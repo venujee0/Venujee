@@ -597,46 +597,419 @@
     };
   }
 
-  /* ===== Advanced Admin Command Center ===== */
+  /* ===== Unified 10-in-1 Admin Command Center ===== */
+  function parseQuestionsFromText(rawText) {
+    var txt = String(rawText || '').replace(/\r/g, '\n').replace(/\u00a0/g, ' ');
+    var blocks = txt.split(/(?=(?:^|\n)\s*(?:Q\.?\s*\d+|Question\s*\d+|\d{1,3}\s*[.)])\s+)/i).filter(function (b) { return b.trim().length > 8; });
+    var parsed = [];
+    blocks.forEach(function (blk, idx) {
+      var clean = blk.replace(/^\s*(?:Q\.?\s*\d+|Question\s*\d+|\d{1,3}\s*[.)])\s*/i, '').trim();
+      if (!clean) return;
+      var solMatch = clean.match(/(?:^|\n)\s*(?:Sol(?:ution)?|Exp(?:lanation)?|Hint)\s*[:.\-]\s*([\s\S]*)$/i);
+      var exp = solMatch ? solMatch[1].trim() : '';
+      if (solMatch) clean = clean.slice(0, solMatch.index).trim();
+
+      var ansMatch = clean.match(/(?:^|\n|\s)(?:Ans(?:wer)?|Correct(?:\s*Option)?)\s*[:.\-]\s*\(?([A-D1-4])\)?/i);
+      var correctIdx = 0;
+      if (ansMatch) {
+        var ch = ansMatch[1].toUpperCase();
+        correctIdx = ch >= '1' && ch <= '4' ? Number(ch) - 1 : Math.max(0, ['A', 'B', 'C', 'D'].indexOf(ch));
+        clean = clean.slice(0, ansMatch.index).trim();
+      }
+
+      var optParts = clean.split(/(?:^|\n|\s)(?:\(([A-Da-d])\)|([A-Da-d])\)|([A-Da-d])\.)\s+/);
+      var qText = (optParts[0] || clean).trim();
+      var opts = [];
+      for (var i = 1; i < optParts.length; i += 4) {
+        var val = (optParts[i + 3] || '').trim();
+        if (val) opts.push(val);
+      }
+      if (opts.length < 2) opts = ['Option A', 'Option B', 'Option C', 'Option D'];
+      while (opts.length < 4) opts.push('Option ' + String.fromCharCode(65 + opts.length));
+      parsed.push({
+        id: 'Q_' + Date.now().toString(36).slice(-4) + '_' + (idx + 1),
+        difficulty: 'medium',
+        q_en: qText,
+        q_hi: qText,
+        opts_en: opts.slice(0, 4),
+        opts_hi: opts.slice(0, 4),
+        correct_idx: correctIdx,
+        exp_en: exp,
+        exp_hi: exp
+      });
+    });
+    return parsed;
+  }
+
+  function loadPdfJs() {
+    if (w.pdfjsLib) return Promise.resolve(w.pdfjsLib);
+    return new Promise(function (resolve, reject) {
+      var sc = d.createElement('script');
+      sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+      sc.onload = function () {
+        if (w.pdfjsLib) {
+          w.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+          resolve(w.pdfjsLib);
+        } else reject(new Error('PDF parser failed to initialize.'));
+      };
+      sc.onerror = function () { reject(new Error('Could not load PDF parser library.')); };
+      d.head.appendChild(sc);
+    });
+  }
+
+  function extractPdfText(file) {
+    return loadPdfJs().then(function (pdfjs) {
+      return file.arrayBuffer().then(function (buf) {
+        return pdfjs.getDocument({ data: buf }).promise;
+      }).then(function (pdf) {
+        var pages = [];
+        for (var p = 1; p <= pdf.numPages; p++) pages.push(p);
+        return pages.reduce(function (chain, pNum) {
+          return chain.then(function (acc) {
+            return pdf.getPage(pNum).then(function (page) {
+              return page.getTextContent().then(function (tc) {
+                var lastY = null, lines = [], cur = '';
+                (tc.items || []).forEach(function (it) {
+                  var y = it.transform ? Math.round(it.transform[5]) : 0;
+                  if (lastY !== null && Math.abs(y - lastY) > 5) { lines.push(cur.trim()); cur = ''; }
+                  cur += (cur ? ' ' : '') + (it.str || '');
+                  lastY = y;
+                });
+                if (cur.trim()) lines.push(cur.trim());
+                return acc + '\n' + lines.join('\n');
+              });
+            });
+          });
+        }, Promise.resolve(''));
+      });
+    });
+  }
+
   function adminDashboard() {
     setScreen('dashboard');
     var tab = 'overview';
-    var cache = { overview: {}, users: [], queues: {}, activity: { attempts: [], events: [] } };
+    var draftQuestions = [];
+    var previewIdx = 0;
+    var cache = {
+      overview: {}, users: [], queues: {}, activity: { attempts: [], events: [] },
+      analytics: { attempts7d: [], events7d: [], topDoubts: [], cmsCounts: {} },
+      cms: { papers: [], questions: [], chapters: [], settings: {} }
+    };
+
+    var navItems = [
+      ['overview', '📊', 'Overview'],
+      ['papers', '📄', 'Papers & PDF'],
+      ['chapters', '📚', 'Chapters'],
+      ['activity', '⚡', 'Analytics'],
+      ['users', '👥', 'Users & XP'],
+      ['queues', '🛡️', 'Moderation'],
+      ['announce', '🔔', 'Notices'],
+      ['settings', '⚙️', 'Settings']
+    ];
 
     app.innerHTML =
-      '<section class="in admin-wrap">' +
-        '<div class="admin-head"><div><p class="auth-kicker">VENU JEE · COMMAND CENTER</p><h1>Admin Dashboard</h1><p id="admin-sync">Loading…</p></div><div class="vj-action-row"><button class="btn" id="admin-refresh">Refresh</button><button class="btn" id="venu-admin-logout">Logout</button></div></div>' +
-        '<div class="vj-admin-tabs">' +
-          '<button type="button" class="vj-tab is-active" data-atab="overview">📊 Overview</button>' +
-          '<button type="button" class="vj-tab" data-atab="users">👥 Users</button>' +
-          '<button type="button" class="vj-tab" data-atab="queues">🛡️ Moderation</button>' +
-          '<button type="button" class="vj-tab" data-atab="activity">⚡ Live Activity</button>' +
-          '<button type="button" class="vj-tab" data-atab="announce">📢 Announcements</button>' +
-        '</div>' +
-        '<div id="admin-tab-view"></div>' +
-        '<div id="admin-user-list" hidden></div>' +
-      '</section>';
+      '<div class="vj-adm-shell">' +
+        '<aside class="vj-adm-side">' +
+          '<div class="vj-adm-brand"><span class="vj-adm-logo">VJ</span><div><strong>VenuJEE</strong><small>Command Center</small></div></div>' +
+          '<nav class="vj-adm-nav">' +
+            navItems.map(function (it) {
+              return '<button type="button" class="vj-adm-navbtn' + (it[0] === tab ? ' is-active' : '') + '" data-atab="' + it[0] + '"><span>' + it[1] + '</span><b>' + it[2] + '</b></button>';
+            }).join('') +
+          '</nav>' +
+          '<div class="vj-adm-sidefoot"><button type="button" class="btn-xs" id="admin-refresh">↻ Refresh</button><button type="button" class="btn-xs is-danger" id="venu-admin-logout">Logout</button></div>' +
+        '</aside>' +
+        '<main class="vj-adm-main">' +
+          '<header class="vj-adm-topbar">' +
+            '<div><p class="auth-kicker">VENU JEE · UNIFIED ADMIN</p><h1 id="adm-title">Command Center</h1><p id="admin-sync" style="font-size:12px;color:#64748b;margin:0">Syncing…</p></div>' +
+            '<div class="vj-action-row"><button type="button" class="btn pri" data-atab-jump="papers">+ Upload Paper PDF</button><button type="button" class="btn" data-atab-jump="chapters">+ Add Chapter</button></div>' +
+          '</header>' +
+          '<div id="admin-tab-view"></div>' +
+          '<div id="admin-user-list" hidden></div>' +
+        '</main>' +
+        '<nav class="vj-adm-dock">' +
+          navItems.slice(0, 5).map(function (it) {
+            return '<button type="button" class="vj-adm-dockbtn' + (it[0] === tab ? ' is-active' : '') + '" data-atab="' + it[0] + '"><span>' + it[1] + '</span><small>' + it[2].split(' ')[0] + '</small></button>';
+          }).join('') +
+        '</nav>' +
+      '</div>';
+
+    function switchTab(next) {
+      tab = next;
+      renderAdminTab();
+    }
 
     function renderAdminTab() {
       var view = d.getElementById('admin-tab-view');
       if (!view) return;
       app.querySelectorAll('[data-atab]').forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-atab') === tab); });
+      var titleEl = d.getElementById('adm-title');
+      var foundNav = navItems.filter(function (x) { return x[0] === tab; })[0];
+      if (titleEl && foundNav) titleEl.textContent = foundNav[1] + ' ' + foundNav[2];
 
       if (tab === 'overview') {
         var o = cache.overview || {};
+        var cc = (cache.analytics && cache.analytics.cmsCounts) || {};
         view.innerHTML =
-          '<div class="admin-grid">' +
-            '<article class="admin-stat"><span>Registered Users</span><strong>' + (o.active_users || 0) + '</strong></article>' +
-            '<article class="admin-stat"><span>Active Sessions</span><strong>' + (o.active_sessions || 0) + '</strong></article>' +
-            '<article class="admin-stat"><span>Open Feedback</span><strong>' + (o.open_feedback || 0) + '</strong></article>' +
-            '<article class="admin-stat"><span>Help Requests</span><strong>' + (o.open_help_requests || 0) + '</strong></article>' +
-            '<article class="admin-stat"><span>Reports</span><strong>' + (o.open_reports || 0) + '</strong></article>' +
-            '<article class="admin-stat"><span>Total Tests</span><strong>' + (Number(o.test_attempts || 0) + Number(o.pyq_attempts || 0)) + '</strong></article>' +
+          '<div class="vj-adm-bento">' +
+            '<article class="vj-bento-card is-hero"><span>Registered Students</span><strong>' + (o.active_users || 0) + '</strong><small>Active Sessions: ' + (o.active_sessions || 0) + '</small></article>' +
+            '<article class="vj-bento-card"><span>Tests Attempted</span><strong>' + (Number(o.test_attempts || 0) + Number(o.pyq_attempts || 0)) + '</strong><small>Mock + PYQ</small></article>' +
+            '<article class="vj-bento-card"><span>CMS Content</span><strong>' + (cc.papers || 0) + ' Papers</strong><small>' + (cc.questions || 0) + ' Questions · ' + (cc.chapters || 0) + ' Chapters</small></article>' +
+            '<article class="vj-bento-card"><span>Open Queues</span><strong>' + (Number(o.open_feedback || 0) + Number(o.open_help_requests || 0) + Number(o.open_reports || 0)) + '</strong><small>Feedback / Help / Reports</small></article>' +
+          '</div>' +
+          '<h3 style="margin:18px 0 10px">Quick Action Hub</h3>' +
+          '<div class="vj-adm-tiles">' +
+            '<button type="button" class="vj-tile is-blue" data-jump="papers"><span>📄</span><strong>Upload Paper PDF</strong><small>Auto-convert PDF into native VenuJEE questions</small></button>' +
+            '<button type="button" class="vj-tile is-indigo" data-jump="chapters"><span>📚</span><strong>Chapter & Notes CMS</strong><small>Create or edit Class 6–12 EN/HI chapters</small></button>' +
+            '<button type="button" class="vj-tile is-emerald" data-jump="activity"><span>📈</span><strong>7-Day Analytics</strong><small>View graphs, live tests & top student doubts</small></button>' +
+            '<button type="button" class="vj-tile is-amber" data-jump="settings"><span>⚙️</span><strong>Site Controls</strong><small>Maintenance mode, guest toggle & banners</small></button>' +
           '</div>';
+        view.querySelectorAll('[data-jump]').forEach(function (b) { b.onclick = function () { switchTab(b.getAttribute('data-jump')); }; });
+      }
+
+      if (tab === 'papers') {
+        var papers = (cache.cms && cache.cms.papers) || [];
+        function drawPaperStudio() {
+          var pq = draftQuestions[previewIdx] || draftQuestions[0] || {
+            q_en: 'Sample Question: If F = 10 N and m = 2 kg, acceleration is:',
+            opts_en: ['2 m/s²', '5 m/s²', '10 m/s²', '20 m/s²'],
+            correct_idx: 1, difficulty: 'medium', exp_en: 'a = F/m = 10/2 = 5 m/s².'
+          };
+          view.innerHTML =
+            '<div class="vj-adm-split">' +
+              '<section class="admin-panel">' +
+                '<h2>📄 Upload Paper PDF → Native Questions</h2>' +
+                '<p style="font-size:13px;color:#64748b;margin-top:0">PDF upload karne par har question VenuJEE ke native test format me convert hoga (PDF viewer nahi dikhega).</p>' +
+                '<div class="vj-adm-formgrid">' +
+                  '<input id="cms-p-title" placeholder="Paper Title (e.g. JEE Main Physics Mock #5)" value="' + esc((d.getElementById('cms-p-title') || {}).value || '') + '">' +
+                  '<select id="cms-p-bank">' +
+                    '<option value="11-physics">Class 11 Physics</option><option value="11-chemistry">Class 11 Chemistry</option><option value="11-maths">Class 11 Maths</option>' +
+                    '<option value="12-physics">Class 12 Physics</option><option value="12-chemistry">Class 12 Chemistry</option><option value="12-maths">Class 12 Maths</option>' +
+                    '<option value="pyq-main">JEE Main PYQ</option><option value="pyq-advanced">JEE Advanced PYQ</option>' +
+                  '</select>' +
+                  '<select id="cms-p-type"><option value="mock">Mock Test</option><option value="pyq">PYQ Paper</option><option value="board">Board Practice</option></select>' +
+                  '<input id="cms-p-dur" type="number" min="5" max="300" value="30" placeholder="Minutes">' +
+                '</div>' +
+                '<div class="vj-pdf-drop">' +
+                  '<label class="btn pri" style="cursor:pointer">📥 Choose Paper PDF<input type="file" id="cms-pdf-file" accept=".pdf,application/pdf" hidden></label>' +
+                  '<button type="button" class="btn" id="cms-add-q">+ Add Single Question</button>' +
+                  '<button type="button" class="btn" id="cms-paste-btn">📋 Paste Text</button>' +
+                '</div>' +
+                '<p id="cms-pdf-status" class="auth-message"></p>' +
+                '<div id="cms-paste-box" hidden style="margin:10px 0"><textarea id="cms-paste-raw" rows="4" placeholder="Paste questions here (Q1. ... (A) ... (B) ... (C) ... (D) ... Ans: B)"></textarea><button type="button" class="btn-xs is-ok" id="cms-parse-raw" style="margin-top:6px">Extract Questions</button></div>' +
+                '<div id="cms-q-list" class="vj-q-editor-list">' +
+                  (draftQuestions.length ? draftQuestions.map(function (q, i) {
+                    return '<div class="vj-q-card' + (i === previewIdx ? ' is-selected' : '') + '" data-qidx="' + i + '">' +
+                      '<div class="vj-q-card-head"><strong>Q' + (i + 1) + '</strong><div class="vj-action-row"><select data-qdiff="' + i + '"><option value="easy"' + (q.difficulty === 'easy' ? ' selected' : '') + '>Easy</option><option value="medium"' + (q.difficulty === 'medium' ? ' selected' : '') + '>Medium</option><option value="hard"' + (q.difficulty === 'hard' ? ' selected' : '') + '>Hard</option></select><button type="button" class="btn-xs" data-qprev="' + i + '">Preview</button><button type="button" class="btn-xs is-danger" data-qrm="' + i + '">✕</button></div></div>' +
+                      '<textarea rows="2" data-qtext="' + i + '" placeholder="Question text (EN)">' + esc(q.q_en) + '</textarea>' +
+                      '<div class="vj-opts-grid">' +
+                        [0, 1, 2, 3].map(function (oi) {
+                          return '<div class="vj-opt-row"><input type="radio" name="qans_' + i + '" data-qans="' + i + '" value="' + oi + '"' + (Number(q.correct_idx) === oi ? ' checked' : '') + '><input data-qopt="' + i + '_' + oi + '" value="' + esc((q.opts_en || [])[oi] || '') + '" placeholder="Option ' + String.fromCharCode(65 + oi) + '"></div>';
+                        }).join('') +
+                      '</div>' +
+                      '<input data-qexp="' + i + '" value="' + esc(q.exp_en || '') + '" placeholder="Solution / Explanation (optional)">' +
+                    '</div>';
+                  }).join('') : '<p style="color:#64748b;font-size:13px">Upload a PDF or click "+ Add Single Question" to start building this paper.</p>') +
+                '</div>' +
+                '<div class="vj-action-row" style="margin-top:12px">' +
+                  '<button type="button" class="btn pri" id="cms-publish-paper">🚀 Publish Paper to Live Site</button>' +
+                  '<button type="button" class="btn" id="cms-draft-paper">Save as Draft</button>' +
+                '</div>' +
+                '<p id="cms-paper-msg" class="auth-message"></p>' +
+              '</section>' +
+              '<aside class="admin-panel vj-live-preview">' +
+                '<p class="auth-kicker">LIVE STUDENT PREVIEW (NATIVE UI)</p>' +
+                '<div class="vj-native-qbox">' +
+                  '<div class="vj-native-qmeta"><span class="vj-badge-status is-admin">' + esc((pq.difficulty || 'medium').toUpperCase()) + '</span><span>Question ' + (previewIdx + 1) + ' of ' + Math.max(1, draftQuestions.length) + '</span></div>' +
+                  '<p class="vj-native-qtitle">' + esc(pq.q_en) + '</p>' +
+                  '<div class="vj-native-opts">' +
+                    (pq.opts_en || []).map(function (op, oi) {
+                      return '<div class="vj-native-opt' + (Number(pq.correct_idx) === oi ? ' is-correct' : '') + '"><b>' + String.fromCharCode(65 + oi) + '.</b> ' + esc(op) + '</div>';
+                    }).join('') +
+                  '</div>' +
+                  (pq.exp_en ? '<div class="vj-native-sol"><strong>Solution:</strong> ' + esc(pq.exp_en) + '</div>' : '') +
+                '</div>' +
+              '</aside>' +
+            '</div>' +
+            '<section class="admin-panel" style="margin-top:16px">' +
+              '<h3>📚 Published & Draft Papers (' + papers.length + ')</h3>' +
+              '<div class="vj-adm-kanban">' +
+                (papers.length ? papers.map(function (p) {
+                  var pub = p.status === 'published';
+                  return '<div class="vj-admin-user-row"><div><strong>' + esc(p.title) + '</strong> <span class="vj-badge-status ' + (pub ? 'is-resolved' : 'is-open') + '">' + esc(p.status) + '</span><div style="font-size:12px;color:#64748b">' + esc(p.bank_key) + ' · ' + esc(p.exam_type) + ' · ' + esc(p.duration_min) + ' min</div></div><div class="vj-action-row"><button type="button" class="btn-xs" data-ptog="' + esc(p.id) + '" data-pnext="' + (pub ? 'draft' : 'published') + '">' + (pub ? 'Move to Draft' : 'Publish') + '</button><button type="button" class="btn-xs is-danger" data-pdel="' + esc(p.id) + '">Delete</button></div></div>';
+                }).join('') : '<p style="color:#64748b">No custom papers uploaded yet.</p>') +
+              '</div>' +
+            '</section>';
+
+          d.getElementById('cms-pdf-file').onchange = function (e) {
+            var file = e.target.files && e.target.files[0];
+            if (!file) return;
+            msg('cms-pdf-status', 'Reading PDF and extracting questions…', false);
+            extractPdfText(file).then(function (text) {
+              var items = parseQuestionsFromText(text);
+              if (!items.length) {
+                msg('cms-pdf-status', 'Could not auto-detect Q1/A/B/C/D format. Use Paste Text or Add Single Question.', true);
+                return;
+              }
+              draftQuestions = draftQuestions.concat(items);
+              previewIdx = Math.max(0, draftQuestions.length - items.length);
+              drawPaperStudio();
+              msg('cms-pdf-status', 'Extracted ' + items.length + ' questions from PDF into native format!', false);
+            }).catch(function (err) { msg('cms-pdf-status', friendly(err), true); });
+          };
+
+          d.getElementById('cms-add-q').onclick = function () {
+            draftQuestions.push({ id: 'Q_' + Date.now().toString(36), difficulty: 'medium', q_en: '', opts_en: ['', '', '', ''], correct_idx: 0, exp_en: '' });
+            previewIdx = draftQuestions.length - 1;
+            drawPaperStudio();
+          };
+          d.getElementById('cms-paste-btn').onclick = function () {
+            var bx = d.getElementById('cms-paste-box');
+            bx.hidden = !bx.hidden;
+          };
+          var parseBtn = d.getElementById('cms-parse-raw');
+          if (parseBtn) parseBtn.onclick = function () {
+            var raw = d.getElementById('cms-paste-raw').value;
+            var items = parseQuestionsFromText(raw);
+            if (!items.length) { msg('cms-pdf-status', 'No questions detected in pasted text.', true); return; }
+            draftQuestions = draftQuestions.concat(items);
+            drawPaperStudio();
+          };
+
+          view.querySelectorAll('[data-qtext]').forEach(function (el) {
+            el.oninput = function () { draftQuestions[Number(el.getAttribute('data-qtext'))].q_en = el.value; };
+          });
+          view.querySelectorAll('[data-qdiff]').forEach(function (el) {
+            el.onchange = function () { draftQuestions[Number(el.getAttribute('data-qdiff'))].difficulty = el.value; };
+          });
+          view.querySelectorAll('[data-qans]').forEach(function (el) {
+            el.onchange = function () { draftQuestions[Number(el.getAttribute('data-qans'))].correct_idx = Number(el.value); };
+          });
+          view.querySelectorAll('[data-qopt]').forEach(function (el) {
+            el.oninput = function () {
+              var parts = el.getAttribute('data-qopt').split('_');
+              draftQuestions[Number(parts[0])].opts_en[Number(parts[1])] = el.value;
+            };
+          });
+          view.querySelectorAll('[data-qexp]').forEach(function (el) {
+            el.oninput = function () { draftQuestions[Number(el.getAttribute('data-qexp'))].exp_en = el.value; };
+          });
+          view.querySelectorAll('[data-qprev]').forEach(function (el) {
+            el.onclick = function () { previewIdx = Number(el.getAttribute('data-qprev')); drawPaperStudio(); };
+          });
+          view.querySelectorAll('[data-qrm]').forEach(function (el) {
+            el.onclick = function () { draftQuestions.splice(Number(el.getAttribute('data-qrm')), 1); previewIdx = 0; drawPaperStudio(); };
+          });
+
+          function savePaper(status) {
+            var title = (d.getElementById('cms-p-title').value || '').trim();
+            if (!title) { msg('cms-paper-msg', 'Please enter a paper title first.', true); return; }
+            if (!draftQuestions.length) { msg('cms-paper-msg', 'Add or upload at least 1 question.', true); return; }
+            api.saveAdminPaper({
+              title: title,
+              bank_key: d.getElementById('cms-p-bank').value,
+              exam_type: d.getElementById('cms-p-type').value,
+              duration_min: Number(d.getElementById('cms-p-dur').value || 30),
+              status: status,
+              questions: draftQuestions
+            }).then(function (r) {
+              draftQuestions = [];
+              msg('cms-paper-msg', 'Saved ' + (r.inserted || 0) + ' questions (' + status + ')!', false);
+              loadAll();
+            }).catch(function (err) { msg('cms-paper-msg', friendly(err), true); });
+          }
+          d.getElementById('cms-publish-paper').onclick = function () { savePaper('published'); };
+          d.getElementById('cms-draft-paper').onclick = function () { savePaper('draft'); };
+
+          view.querySelectorAll('[data-ptog]').forEach(function (b) {
+            b.onclick = function () { api.toggleAdminPaper(b.getAttribute('data-ptog'), b.getAttribute('data-pnext')).then(loadAll); };
+          });
+          view.querySelectorAll('[data-pdel]').forEach(function (b) {
+            b.onclick = function () { api.deleteAdminPaper(b.getAttribute('data-pdel')).then(loadAll); };
+          });
+        }
+        drawPaperStudio();
+      }
+
+      if (tab === 'chapters') {
+        var chaps = (cache.cms && cache.cms.chapters) || [];
+        view.innerHTML =
+          '<section class="admin-panel">' +
+            '<h2>📚 Chapter & Notes CMS</h2>' +
+            '<form id="cms-chap-form" class="auth-form">' +
+              '<div class="vj-adm-formgrid">' +
+                '<select id="cms-c-cls"><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11" selected>Class 11</option><option value="12">Class 12</option></select>' +
+                '<select id="cms-c-sub"><option value="physics">Physics</option><option value="chemistry">Chemistry</option><option value="maths">Maths</option></select>' +
+                '<select id="cms-c-st"><option value="published">Published</option><option value="draft">Draft</option></select>' +
+              '</div>' +
+              '<input id="cms-c-title-en" placeholder="Chapter Title (English)" required>' +
+              '<input id="cms-c-title-hi" placeholder="Chapter Title (Hindi — optional)">' +
+              '<textarea id="cms-c-body-en" rows="4" placeholder="Chapter Notes / Explanation (English)" required></textarea>' +
+              '<textarea id="cms-c-body-hi" rows="3" placeholder="Chapter Notes (Hindi — optional)"></textarea>' +
+              '<textarea id="cms-c-formulas" rows="2" placeholder="Key Formulas (one per line)"></textarea>' +
+              '<button class="btn pri" type="submit">Save Chapter</button>' +
+              '<p id="cms-chap-msg" class="auth-message"></p>' +
+            '</form>' +
+          '</section>' +
+          '<section class="admin-panel"><h3>Saved CMS Chapters (' + chaps.length + ')</h3>' +
+            (chaps.length ? chaps.map(function (c) {
+              return '<div class="vj-admin-user-row"><div><strong>' + esc(c.title_en) + '</strong> <span class="vj-badge-status ' + (c.status === 'published' ? 'is-resolved' : 'is-open') + '">' + esc(c.status) + '</span><div style="font-size:12px;color:#64748b">Class ' + esc(c.class_level) + ' · ' + esc(c.subject) + '</div></div><button type="button" class="btn-xs is-danger" data-cdel="' + esc(c.id) + '">Delete</button></div>';
+            }).join('') : '<p style="color:#64748b">No custom chapters yet.</p>') +
+          '</section>';
+        d.getElementById('cms-chap-form').onsubmit = function (e) {
+          e.preventDefault();
+          var forms = (d.getElementById('cms-c-formulas').value || '').split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
+          api.saveAdminChapter({
+            class_level: d.getElementById('cms-c-cls').value,
+            subject: d.getElementById('cms-c-sub').value,
+            status: d.getElementById('cms-c-st').value,
+            title_en: d.getElementById('cms-c-title-en').value.trim(),
+            title_hi: d.getElementById('cms-c-title-hi').value.trim(),
+            body_en: d.getElementById('cms-c-body-en').value.trim(),
+            body_hi: d.getElementById('cms-c-body-hi').value.trim(),
+            formulas: forms
+          }).then(function () {
+            msg('cms-chap-msg', 'Chapter saved!', false);
+            d.getElementById('cms-chap-form').reset();
+            loadAll();
+          }).catch(function (err) { msg('cms-chap-msg', friendly(err), true); });
+        };
+        view.querySelectorAll('[data-cdel]').forEach(function (b) {
+          b.onclick = function () { api.deleteAdminChapter(b.getAttribute('data-cdel')).then(loadAll); };
+        });
+      }
+
+      if (tab === 'activity') {
+        var act = cache.activity || {};
+        var an = cache.analytics || {};
+        var atts = act.attempts || [], evs = act.events || [];
+        var days7 = an.attempts7d || [];
+        var max7 = days7.reduce(function (m, x) { return Math.max(m, Number(x.cnt || 0)); }, 1);
+        var topD = an.topDoubts || [];
+        view.innerHTML =
+          '<section class="vj-adm-cockpit">' +
+            '<h3>📊 7-Day Test Activity Cockpit</h3>' +
+            '<div class="vj-cockpit-bars">' +
+              (days7.length ? days7.map(function (x) {
+                var h = Math.max(10, Math.round((Number(x.cnt || 0) / max7) * 100));
+                return '<div class="vj-cbar-col"><span>' + Number(x.cnt || 0) + '</span><div class="vj-cbar-track"><i style="height:' + h + '%"></i></div><small>' + esc((x.day || '').slice(5)) + '</small></div>';
+              }).join('') : '<p style="color:#94a3b8;font-size:13px">No 7-day test data yet.</p>') +
+            '</div>' +
+          '</section>' +
+          '<section class="admin-panel"><h3>🔖 Most Marked Student Doubts</h3>' +
+            (topD.length ? topD.map(function (x) {
+              return '<div class="vj-doubt-item"><span><strong>' + esc(x.title || x.route) + '</strong> <small>(' + esc(x.subject || 'General') + ')</small></span><span class="vj-badge-status is-open">' + esc(x.cnt) + ' doubts</span></div>';
+            }).join('') : '<p style="color:#64748b">No doubts marked yet.</p>') +
+          '</section>' +
+          '<section class="admin-panel"><h3>Recent Student Tests</h3>' + (atts.length ? atts.map(function (a) {
+            return '<div class="vj-doubt-item"><span><strong>' + esc(a.display_name || a.email || 'Student') + '</strong> · ' + esc((a.kind || 'mock').toUpperCase()) + '</span><strong>' + esc(a.score) + '/' + esc(a.total) + '</strong></div>';
+          }).join('') : '<p>No recent attempts.</p>') + '</section>' +
+          '<section class="admin-panel"><h3>Recent Study Events</h3>' + (evs.length ? evs.map(function (e) {
+            return '<div class="vj-doubt-item"><span><strong>' + esc(e.display_name || 'Student') + '</strong> · ' + esc(e.event_type) + '</span><small style="color:#64748b">' + esc((e.created_at || '').slice(0, 16).replace('T', ' ')) + '</small></div>';
+          }).join('') : '<p>No recent events.</p>') + '</section>';
       }
 
       if (tab === 'users') {
-        view.innerHTML = '<section class="admin-panel"><h2>User Management</h2><input class="vj-admin-search" id="admin-user-q" placeholder="Search by name or email…"><div id="admin-users-rows"></div></section>';
+        view.innerHTML = '<section class="admin-panel"><h2>User & XP Management</h2><input class="vj-admin-search" id="admin-user-q" placeholder="Search by name or email…"><div id="admin-users-rows"></div></section>';
         function drawUsers(qStr) {
           var q = (qStr || '').toLowerCase();
           var list = (cache.users || []).filter(function (u) {
@@ -646,18 +1019,17 @@
           if (!host) return;
           host.innerHTML = list.length ? list.map(function (u) {
             var blk = Number(u.is_blocked || 0) === 1;
-            return '<div class="vj-admin-user-row"><div><strong>' + esc(u.display_name) + '</strong> <span class="vj-badge-status ' + (u.role === 'admin' ? 'is-admin' : '') + '">' + esc(u.role) + '</span>' + (blk ? ' <span class="vj-badge-status is-blocked">Blocked</span>' : '') + '<div style="font-size:12px;color:#64748b">' + esc(u.email) + ' · Class ' + esc(u.class_level || '—') + '</div></div><div class="vj-action-row"><button type="button" class="btn-xs" data-urole="' + esc(u.id) + '" data-next="' + (u.role === 'admin' ? 'student' : 'admin') + '">' + (u.role === 'admin' ? 'Make Student' : 'Make Admin') + '</button><button type="button" class="btn-xs ' + (blk ? 'is-ok' : 'is-danger') + '" data-ublock="' + esc(u.id) + '" data-val="' + (blk ? '0' : '1') + '">' + (blk ? 'Unblock' : 'Block') + '</button></div></div>';
+            return '<div class="vj-admin-user-row"><div><strong>' + esc(u.display_name) + '</strong> <span class="vj-badge-status ' + (u.role === 'admin' ? 'is-admin' : '') + '">' + esc(u.role) + '</span>' + (blk ? ' <span class="vj-badge-status is-blocked">Blocked</span>' : '') + '<div style="font-size:12px;color:#64748b">' + esc(u.email) + ' · Class ' + esc(u.class_level || '—') + '</div></div><div class="vj-action-row"><button type="button" class="btn-xs is-ok" data-uxp="' + esc(u.id) + '">+50 XP</button><button type="button" class="btn-xs" data-urole="' + esc(u.id) + '" data-next="' + (u.role === 'admin' ? 'student' : 'admin') + '">' + (u.role === 'admin' ? 'Make Student' : 'Make Admin') + '</button><button type="button" class="btn-xs ' + (blk ? 'is-ok' : 'is-danger') + '" data-ublock="' + esc(u.id) + '" data-val="' + (blk ? '0' : '1') + '">' + (blk ? 'Unblock' : 'Block') + '</button></div></div>';
           }).join('') : '<p>No matching users.</p>';
 
+          host.querySelectorAll('[data-uxp]').forEach(function (b) {
+            b.onclick = function () { api.adjustAdminUserXp(b.getAttribute('data-uxp'), 50, 'Admin bonus').then(function () { b.textContent = '+50 ✓'; }); };
+          });
           host.querySelectorAll('[data-urole]').forEach(function (b) {
-            b.onclick = function () {
-              api.updateAdminUser(b.getAttribute('data-urole'), { role: b.getAttribute('data-next') }).then(loadAll);
-            };
+            b.onclick = function () { api.updateAdminUser(b.getAttribute('data-urole'), { role: b.getAttribute('data-next') }).then(loadAll); };
           });
           host.querySelectorAll('[data-ublock]').forEach(function (b) {
-            b.onclick = function () {
-              api.updateAdminUser(b.getAttribute('data-ublock'), { is_blocked: b.getAttribute('data-val') === '1' }).then(loadAll);
-            };
+            b.onclick = function () { api.updateAdminUser(b.getAttribute('data-ublock'), { is_blocked: b.getAttribute('data-val') === '1' }).then(loadAll); };
           });
         }
         drawUsers('');
@@ -681,18 +1053,6 @@
         });
       }
 
-      if (tab === 'activity') {
-        var act = cache.activity || {};
-        var atts = act.attempts || [], evs = act.events || [];
-        view.innerHTML =
-          '<section class="admin-panel"><h3>Recent Student Tests</h3>' + (atts.length ? atts.map(function (a) {
-            return '<div class="vj-doubt-item"><span><strong>' + esc(a.display_name || a.email || 'Student') + '</strong> · ' + esc((a.kind || 'mock').toUpperCase()) + '</span><strong>' + esc(a.score) + '/' + esc(a.total) + '</strong></div>';
-          }).join('') : '<p>No recent attempts.</p>') + '</section>' +
-          '<section class="admin-panel"><h3>Recent Page & Study Events</h3>' + (evs.length ? evs.map(function (e) {
-            return '<div class="vj-doubt-item"><span><strong>' + esc(e.display_name || 'Student') + '</strong> · ' + esc(e.event_type) + '</span><small style="color:#64748b">' + esc((e.created_at || '').slice(0, 16).replace('T', ' ')) + '</small></div>';
-          }).join('') : '<p>No recent events.</p>') + '</section>';
-      }
-
       if (tab === 'announce') {
         view.innerHTML =
           '<section class="admin-panel"><h2>🔔 Send Bell Notification (All Users)</h2><form id="admin-notice-form" class="auth-form"><input id="admin-notice-title" placeholder="Notification Title" required><textarea id="admin-notice-body" placeholder="Write announcement for all students…" rows="3" required></textarea><button class="btn pri" type="submit">Send to Bell</button><p id="admin-notice-msg" class="auth-message"></p></form></section>' +
@@ -710,6 +1070,31 @@
             .catch(function (err) { msg('admin-banner-msg', friendly(err), true); });
         };
       }
+
+      if (tab === 'settings') {
+        var st = (cache.cms && cache.cms.settings) || {};
+        view.innerHTML =
+          '<section class="admin-panel"><h2>⚙️ Global Site Settings</h2><form id="admin-set-form" class="auth-form">' +
+            '<label style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="set-maint"' + (st.maintenance ? ' checked' : '') + ' style="width:auto"> Maintenance Mode (Show notice to students)</label>' +
+            '<input id="set-maint-msg" value="' + esc(st.maintenance_msg || '') + '" placeholder="Maintenance message">' +
+            '<label style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="set-guest"' + (st.allow_guest !== false ? ' checked' : '') + ' style="width:auto"> Allow Guest Access</label>' +
+            '<label style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="set-reg"' + (st.allow_register !== false ? ' checked' : '') + ' style="width:auto"> Allow New Student Signups</label>' +
+            '<input id="set-feat-lbl" value="' + esc(st.featured_label || '') + '" placeholder="Featured highlight label (optional)">' +
+            '<button class="btn pri" type="submit">Save Site Settings</button>' +
+            '<p id="admin-set-msg" class="auth-message"></p>' +
+          '</form></section>';
+        d.getElementById('admin-set-form').onsubmit = function (e) {
+          e.preventDefault();
+          api.saveAdminSettings({
+            maintenance: d.getElementById('set-maint').checked,
+            maintenance_msg: d.getElementById('set-maint-msg').value.trim(),
+            allow_guest: d.getElementById('set-guest').checked,
+            allow_register: d.getElementById('set-reg').checked,
+            featured_label: d.getElementById('set-feat-lbl').value.trim()
+          }).then(function () { msg('admin-set-msg', 'Site settings saved!', false); loadAll(); })
+            .catch(function (err) { msg('admin-set-msg', friendly(err), true); });
+        };
+      }
     }
 
     function loadAll() {
@@ -717,12 +1102,16 @@
         api.getAdminOverview(),
         api.getAdminUsers(100, 0),
         api.getAdminQueues(),
-        api.getAdminActivity().catch(function () { return { attempts: [], events: [] }; })
+        api.getAdminActivity().catch(function () { return { attempts: [], events: [] }; }),
+        api.getAdminAnalytics().catch(function () { return { attempts7d: [], events7d: [], topDoubts: [], cmsCounts: {} }; }),
+        api.getAdminCmsAll().catch(function () { return { papers: [], questions: [], chapters: [], settings: {} }; })
       ]).then(function (r) {
         cache.overview = r[0].overview || {};
         cache.users = r[1].users || [];
         cache.queues = r[2] || {};
         cache.activity = r[3] || { attempts: [], events: [] };
+        cache.analytics = r[4] || {};
+        cache.cms = r[5] || { papers: [], questions: [], chapters: [], settings: {} };
         var syncEl = d.getElementById('admin-sync');
         if (syncEl) syncEl.textContent = 'Cloudflare API connected · ' + new Date().toLocaleTimeString();
         renderAdminTab();
@@ -733,7 +1122,10 @@
     }
 
     app.querySelectorAll('[data-atab]').forEach(function (b) {
-      b.onclick = function () { tab = b.getAttribute('data-atab'); renderAdminTab(); };
+      b.onclick = function () { switchTab(b.getAttribute('data-atab')); };
+    });
+    app.querySelectorAll('[data-atab-jump]').forEach(function (b) {
+      b.onclick = function () { switchTab(b.getAttribute('data-atab-jump')); };
     });
     d.getElementById('admin-refresh').onclick = loadAll;
     d.getElementById('venu-admin-logout').onclick = logout;
