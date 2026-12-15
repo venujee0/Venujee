@@ -130,7 +130,7 @@
     if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
     var info = matchBank(enH), tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
     var origEn = (sec.body && sec.body.en) || '', origHi = (sec.body && sec.body.hi) || origEn;
-    var use3D = !!info.has3D && /Chirality|Stereochem|SN2|Optical|DNA|Protein|Helix|Structure/i.test(enH);
+    var use3D = !!info.has3D && /Chirality|Stereochem|SN2|Optical|DNA|Protein|Helix|Structure/i.test(enH) && !!(window.VENU_D3 && window.VENU_D3.mol3d && typeof window.VENU_D3.mol3d.frame === 'function');
 
     function buildBody(isHi) {
       var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = isHi ? origHi : origEn;
@@ -163,7 +163,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: sec.dg || null, d3: use3D ? 'mol3d' : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: sec.dg || null, d3: (use3D ? 'mol3d' : null) || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   ['chemistry-haloalkanes-and-haloarenes', 'chemistry-alcohols-phenols-and-ethers', 'chemistry-aldehydes-ketones-and-carboxylic-acids', 'chemistry-amines', 'chemistry-biomolecules'].forEach(function (cid) {

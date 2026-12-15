@@ -4,7 +4,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['chem12_cft_i2d'] = '<div class="i2d" data-i2d="cft_2d"></div>';
+  DG['chem12_cft_i2d'] = window.VENU_I2D_SVG('cft_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -69,7 +69,7 @@
     if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
     var info = matchBank(enH), tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
     var origEn = (sec.body && sec.body.en) || '', origHi = (sec.body && sec.body.hi) || origEn;
-    var use3D = !!info.has3D && /Isomerism|Crystal field|Valence bond|Geometry/i.test(enH);
+    var use3D = !!info.has3D && /Isomerism|Crystal field|Valence bond|Geometry/i.test(enH) && !!(window.VENU_D3 && window.VENU_D3[info.d3Key] && typeof window.VENU_D3[info.d3Key].frame === 'function');
 
     function buildBody(isHi) {
       var L = function (e, h) { return isHi ? h : e; }, title = isHi ? tHi : tEn, orig = isHi ? origHi : origEn;
@@ -102,7 +102,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? 'cft3d' : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: (use3D ? 'cft3d' : null) || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   ['chemistry-d-and-f-block-elements', 'chemistry-coordination-compounds'].forEach(function (cid) {

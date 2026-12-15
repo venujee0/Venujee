@@ -8,13 +8,28 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG = window.VENU_DG || {};
+  function bilingualDiagram(svg, titleEn, titleHi) {
+    function escapeXml(value) {
+      return String(value).replace(/[&<>"']/g, function (ch) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[ch]; });
+    }
+    return function (lang) {
+      var title = escapeXml(lang === 'hi' ? titleHi : titleEn);
+      var markup = svg.replace(/<svg\b([^>]*)>/, function (_match, attrs) {
+        attrs = attrs.replace(/\s+aria-label="[^"]*"/, '');
+        if (!/\sxmlns=/.test(attrs)) attrs += ' xmlns="http://www.w3.org/2000/svg"';
+        return '<svg' + attrs + ' role="img" aria-label="' + title + '"><title>' + title + '</title><desc>' + title + '</desc>';
+      });
+      return markup;
+    };
+  }
+
 
   // 1. Ensure missing 2D diagrams exist globally
   if (!DG['math_itf_2d']) {
-    DG['math_itf_2d'] = '<svg viewBox="0 0 640 220" width="100%" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px"><line x1="40" y1="110" x2="600" y2="110" stroke="#94a3b8" stroke-width="1.5"/><line x1="320" y1="15" x2="320" y2="205" stroke="#94a3b8" stroke-width="1.5"/><path d="M 60 110 Q 125 30 190 110 T 320 110 T 450 110 T 580 110" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M 60 65 Q 125 110 190 155 T 320 65 T 450 155" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6 4"/><text x="330" y="32" font-size="13" font-weight="700" fill="#2563eb">y = sin x (Principal [−π/2, π/2])</text><text x="330" y="52" font-size="12" font-weight="700" fill="#16a34a">y = cos x (Principal [0, π])</text></svg>';
+    DG['math_itf_2d'] = bilingualDiagram('<svg viewBox="0 0 640 220" width="100%" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px"><line x1="40" y1="110" x2="600" y2="110" stroke="#94a3b8" stroke-width="1.5"/><line x1="320" y1="15" x2="320" y2="205" stroke="#94a3b8" stroke-width="1.5"/><path d="M 60 110 Q 125 30 190 110 T 320 110 T 450 110 T 580 110" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M 60 65 Q 125 110 190 155 T 320 65 T 450 155" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6 4"/><text x="330" y="32" font-size="13" font-weight="700" fill="#2563eb">y = sin x (Principal [−π/2, π/2])</text><text x="330" y="52" font-size="12" font-weight="700" fill="#16a34a">y = cos x (Principal [0, π])</text></svg>', "Inverse Trigonometric Functions", "प्रतिलोम त्रिकोणमितीय फलन");
   }
   if (!DG['math_lpp_2d']) {
-    DG['math_lpp_2d'] = '<svg viewBox="0 0 640 220" width="100%" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px"><line x1="80" y1="185" x2="580" y2="185" stroke="#64748b" stroke-width="2"/><line x1="80" y1="20" x2="80" y2="185" stroke="#64748b" stroke-width="2"/><polygon points="80,185 80,65 260,95 360,185" fill="rgba(37,99,235,0.18)" stroke="#2563eb" stroke-width="2.5"/><line x1="80" y1="45" x2="480" y2="185" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><circle cx="260" cy="95" r="5.5" fill="#dc2626"/><text x="270" y="92" font-size="12" font-weight="700" fill="#dc2626">Optimal Corner (x*, y*)</text><text x="120" y="145" font-size="13" font-weight="700" fill="#1e3a8a">Feasible Region (ax + by ≤ c)</text></svg>';
+    DG['math_lpp_2d'] = bilingualDiagram('<svg viewBox="0 0 640 220" width="100%" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px"><line x1="80" y1="185" x2="580" y2="185" stroke="#64748b" stroke-width="2"/><line x1="80" y1="20" x2="80" y2="185" stroke="#64748b" stroke-width="2"/><polygon points="80,185 80,65 260,95 360,185" fill="rgba(37,99,235,0.18)" stroke="#2563eb" stroke-width="2.5"/><line x1="80" y1="45" x2="480" y2="185" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 4"/><circle cx="260" cy="95" r="5.5" fill="#dc2626"/><text x="270" y="92" font-size="12" font-weight="700" fill="#dc2626">Optimal Corner (x*, y*)</text><text x="120" y="145" font-size="13" font-weight="700" fill="#1e3a8a">Feasible Region (ax + by ≤ c)</text></svg>', "Linear Programming Feasible Region", "रैखिक प्रोग्रामन का साध्य क्षेत्र");
   }
 
   // 2. Real, concrete, hard JEE Main / JEE Advanced / Olympiad Question Bank by Subject & Chapter

@@ -7,10 +7,10 @@
   var D3 = window.VENU_D3 = window.VENU_D3 || {};
 
   // Interactive 2D diagram containers (mounted by interactive-2d.js)
-  DG['phys0_trig_i2d'] = '<div class="i2d" data-i2d="trig_approx"></div>';
-  DG['phys0_diff_i2d'] = '<div class="i2d" data-i2d="diff_slope"></div>';
-  DG['phys0_integ_i2d'] = '<div class="i2d" data-i2d="integ_area"></div>';
-  DG['phys0_binom_i2d'] = '<div class="i2d" data-i2d="binom_approx"></div>';
+  DG['phys0_trig_i2d'] = window.VENU_I2D_SVG('trig_approx');
+  DG['phys0_diff_i2d'] = window.VENU_I2D_SVG('diff_slope');
+  DG['phys0_integ_i2d'] = window.VENU_I2D_SVG('integ_area');
+  DG['phys0_binom_i2d'] = window.VENU_I2D_SVG('binom_approx');
 
   // 3D Gradient Surface ONLY for Topic 0.4 (Vector Calculus: Gradient & Line Integrals)
   D3['grad3d_potential'] = {

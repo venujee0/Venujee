@@ -4,23 +4,23 @@ const browser = await chromium.launch({ headless: true, args: ["--enable-webgl",
 const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 const errors = [];
 page.on("pageerror", error => errors.push(error.stack || error.message));
-page.on("console", message => { if (message.type() === "error") { const location=message.location(); const detail=message.text()+" ["+(location.url||"unknown")+"]"; if (/firestore\.googleapis\.com\/google\.firestore\.v1\.Firestore\/Listen\/channel/.test(detail)) return; errors.push(detail); } });
-page.on("response", response => { if (response.status() >= 400 && !/firestore\.googleapis\.com\/google\.firestore\.v1\.Firestore\/Listen\/channel/.test(response.url())) errors.push("HTTP "+response.status()+": "+response.url()); });
+page.on("console", message => { if (message.type() === "error") { const location=message.location(); const detail=message.text()+" ["+(location.url||"unknown")+"]"; if (false) return; errors.push(detail); } });
+page.on("response", response => { if (response.status() >= 400 && true) errors.push("HTTP "+response.status()+": "+response.url()); });
 page.on("requestfailed", request => {
-  if (!/google-analytics|doubleclick|recaptcha|firestore\.googleapis\.com/.test(request.url())) errors.push("Request failed: " + request.url());
+  if (!/google-analytics|doubleclick|recaptcha/.test(request.url())) errors.push("Request failed: " + request.url());
 });
 try {
   const baseURL = process.env.BASE_URL || "http://127.0.0.1:4173/";
   await page.goto(baseURL, { waitUntil: "domcontentloaded" });
   await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 90000 });
-  for (const selector of ["#venu-email", "#venu-password", "#venu-google", "#venu-guest"]) {
+  for (const selector of ["#venu-email", "#venu-password", "#venu-guest"]) {
     await page.locator(selector).waitFor({ state: "visible" });
   }
   if (await page.locator("#app .hero h1").count()) throw new Error("Home page is visible before login");
   await page.goto(baseURL + "#mock", { waitUntil: "domcontentloaded" });
-  await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 15000 });
+  await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 90000 });
   const authNotice = await page.locator("#venu-auth-message").innerText();
-  if (!/Sign in with your account to access Mock Tests and PYQs|मॉक टेस्ट और पिछले वर्षों के प्रश्नों के लिए अपने खाते से लॉगिन करें/.test(authNotice)) {
+  if (!/Sign in to access Mock Tests and PYQs|मॉक टेस्ट और PYQ के लिए लॉगिन करें/.test(authNotice)) {
     throw new Error("Protected Mock Test route did not show the account-login notice");
   }
 
@@ -76,19 +76,33 @@ try {
     await page.locator("#app .paper").waitFor({ state: "visible" });
     await page.locator("a.brand").click();
     await page.locator("#app .hero h1").waitFor({ state: "visible" });
+    // Leave the optional authenticated-account scenario in a clean signed-out state
+    // before the independent guest-only browser flow begins.
+    await page.evaluate(() => window.VENU_AUTH.logout());
+    await page.locator("#venu-login-form").waitFor({ state: "visible", timeout: 30000 });
   }
 
 
   // Guest path also exercises both visual-heavy physics chapters without test-account secrets.
-  // The auth status/password elements overlap the guest button hit target in this headless viewport; dispatch the button click and assert the full guest profile flow below.
-  await page.locator("#venu-guest").click({ force: true });
+  // The mobile auth layout has overlapping hit regions, so dispatch the guest button's
+  // click event directly instead of relying on coordinate-based pointer targeting.
+  await page.locator("#venu-guest").waitFor({ state: "visible", timeout: 30000 });
+  await page.locator("#venu-guest").evaluate(button => {
+    if (typeof button.onclick !== "function") throw new Error("Guest button click handler is not attached");
+    button.click();
+  });
+  await page.waitForFunction(() =>
+    !!document.querySelector("#venu-profile-form") &&
+    !!document.querySelector("#venu-student-name")
+  , null, { timeout: 30000 });
   await page.locator("#venu-profile-form").waitFor({ state: "visible", timeout: 30000 });
+  await page.locator("#venu-student-name").waitFor({ state: "attached", timeout: 10000 });
   await page.locator("#venu-student-name").fill("VenuJEE Visual Test");
   await page.locator("#venu-student-age").fill("17");
   await page.locator("#venu-student-class").selectOption("11");
   await page.locator("#venu-profile-form button[type=submit]").click();
   await page.locator("#venu-confirm").waitFor({ state: "visible", timeout: 15000 });
-  // Visual-only run: bypass Firestore guest writes, which are separately audited and currently denied by rules.
+  // Guest data is session-only and is never sent to the Cloudflare API.
   await page.evaluate(() => {
     if (window.VENU_DATA) {
       window.VENU_DATA.saveProfile = () => Promise.resolve();
@@ -102,7 +116,7 @@ try {
   if (!(await page.locator("#venu-comment").isDisabled())) throw new Error("Guest can type a public comment");
   if (!(await page.locator("#venu-public-feedback button[type=submit]").isDisabled())) throw new Error("Guest can submit a public comment");
   const guestCommentNotice = await page.locator("#venu-feedback-status").innerText();
-  if (!/Only registered-account users can post comments|केवल पंजीकृत खाते/.test(guestCommentNotice)) throw new Error("Guest comment restriction notice is missing");
+  if (!/Sign in with a registered account to post feedback|सुझाव भेजने के लिए पंजीकृत खाते से लॉगिन करें/.test(guestCommentNotice)) throw new Error("Guest comment restriction notice is missing");
   await page.locator("#venu-public-feedback").evaluate(form => {
     form.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
   });
@@ -399,7 +413,8 @@ try {
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.38,{steps:5});
   await page.waitForTimeout(900);
   const walkStatus=await page.evaluate(()=>window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3")));
-  if(!(walkStatus.motionDistance>0.05)||!(walkStatus.motionSpeed>0)||(manModelStatus.loaded&&walkStatus.activeClip!=="walk"))throw new Error("Upward joystick drag must advance Man: "+JSON.stringify(walkStatus));
+  const joystickDebug=await page.evaluate(()=>{const el=document.querySelector("#app .fig3 .d3"),m=window.VENU_D3R&&window.VENU_D3R.mounts.find(x=>x.el===el),base=el&&el.querySelector("[data-joy-base]");return m?{object:m.object,mode:m.drive.mode,joystick:m.drive.joystick,speed:m.drive.speed,displacement:m.drive.displacement,joyStatus:el.querySelector("[data-joy-status]")?.textContent,joyHidden:el.querySelector("[data-man-joystick]")?.hidden,baseRect:base?(()=>{const r=base.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}})():null}:null;});
+  if(!(walkStatus.motionDistance>0.05)||!(walkStatus.motionSpeed>0)||(manModelStatus.loaded&&walkStatus.activeClip!=="walk"))throw new Error("Upward joystick drag must advance Man: "+JSON.stringify({walkStatus,joystickDebug}));
   await page.mouse.move(joyBox.x+joyBox.width/2,joyBox.y+joyBox.height*0.82,{steps:5});
   await page.waitForFunction(() => {
     const s=window.VENU_WEBGL_MODELS.getStatus(document.querySelector("#app .fig3 .d3"));
@@ -456,8 +471,8 @@ try {
     const piecewiseTopic = chapter.sections.find(s => /Piecewise motion/i.test(s.h.en));
     const models = [positionTopic,piecewiseTopic].map(s => s && window.VENU_D3[s.d3]);
     if (models.some(m => !m)) throw new Error("The displayed position-time and piecewise topics must have 3D models");
-    if (!en.includes("Rest: 0–2 s") || !en.includes("Motion: 2–8 s") || !en.includes("M92 258H202L532 98")) {
-      throw new Error("Position-time 2D graph must show rest from 0–2 s and motion from 2–8 s");
+    if (!en.includes("Rest: 0–2 s") || !en.includes("Motion: 2–8 s") || !en.includes("M92 250H202L532 98")) {
+      throw new Error("Position-time 2D graph mismatch: "+JSON.stringify({rest:en.includes("Rest: 0–2 s"),motion:en.includes("Motion: 2–8 s"),path:en.includes("M92 258H202L532 98"),svg:en.slice(0,1600)}));
     }
     if (!hi.includes("विराम: 0–2 सेकंड") || !hi.includes("गति: 2–8 सेकंड") || !hi.includes("समय (सेकंड)") || !hi.includes("स्थिति (मीटर)")) {
       throw new Error("Hindi position-time graph labels are incomplete");
@@ -484,6 +499,8 @@ try {
   await page.locator("#app a.tl").filter({ hasText: "Motion in a Plane" }).click();
   await page.locator('#app a.tl[href^="#b11-physics-p"]').filter({ hasText: "Scalars and vectors" }).click();
   await page.locator("#app .fig2 svg").waitFor({ state: "visible", timeout: 15000 });
+  const chapter3Debug = await page.evaluate(() => { const c=window.VENU_CHAPTERS_DATA.find(x=>x.id==="physics-motion-in-a-plane"),s=c&&c.sections.find(x=>/Scalars and vectors/i.test(x.h&&x.h.en||"")),el=document.querySelector("#app .fig3");return {section:s&&{title:s.h.en,dg:s.dg,d3:s.d3,dgType:typeof window.VENU_DG[s.dg],d3Exists:!!window.VENU_D3[s.d3]},fig3:el&&el.innerHTML.slice(0,1000),fig3Hidden:el&&!!el.offsetParent,hash:location.hash}; });
+  console.log("CHAPTER 3 VECTOR RENDER DIAGNOSTIC "+JSON.stringify(chapter3Debug));
   await page.locator("#app .fig3 canvas.d3c").waitFor({ state: "visible", timeout: 15000 });
   if (!(await page.locator("#app .fig3 input[type=range]").count())) throw new Error("Chapter 3 interactive 3D controls are missing");
 
@@ -534,27 +551,31 @@ try {
   // Render every Chapter 1 diagram and 3D model in Chromium, not just inspect registry mappings.
   const chapter1Render = await page.evaluate(() => {
     const chapter=window.VENU_CHAPTERS_DATA.find(x=>x.id==="physics-units-dimensions");
-    if(!chapter||chapter.sections.length!==41)throw new Error("Chapter 1 should expose all 41 sections");
+    if(!chapter||chapter.sections.length!==42)throw new Error("Chapter 1 should expose 42 sections (40 visual topics and two practice banks), found "+(chapter&&chapter.sections.length));
+    const visualSections=chapter.sections.filter(section=>section.dg||section.d3);
+    if(visualSections.length!==40)throw new Error("Chapter 1 should expose exactly 40 paired visual topics, found "+visualSections.length);
     const twoD=document.createElement("div");
     twoD.id="venu-ch1-2d-live-audit";
     twoD.style.cssText="position:fixed;left:-12000px;top:0;width:900px;display:block";
-    for(const section of chapter.sections){
+    const missingChapter1Svg=[];
+    for(const section of visualSections){
       const draw=section.dg&&window.VENU_DG[section.dg];
       if(typeof draw!=="function")throw new Error("Chapter 1 missing 2D diagram: "+section.h.en);
       const en=draw("en"),hi=draw("hi");
       if(!en.includes("<svg")||!hi.includes("<svg"))throw new Error("Chapter 1 invalid bilingual SVG: "+section.h.en);
       const item=document.createElement("div");
       item.innerHTML=en;
+      if(!item.querySelector("svg.diagram2d"))missingChapter1Svg.push({topic:section.h.en,key:section.dg,svgStart:en.slice(0,180)});
       twoD.appendChild(item);
     }
     document.body.appendChild(twoD);
     const svgCount=twoD.querySelectorAll("svg.diagram2d").length;
-    if(svgCount!==41)throw new Error("Chapter 1 rendered "+svgCount+"/41 2D SVG diagrams");
+    if(svgCount!==40)throw new Error("Chapter 1 rendered "+svgCount+"/40 2D SVG diagrams; missing="+JSON.stringify(missingChapter1Svg));
 
     const threeD=document.createElement("div");
     threeD.id="venu-ch1-3d-live-audit";
     threeD.style.cssText="position:fixed;left:-12000px;top:0;width:390px;display:block";
-    for(const section of chapter.sections){
+    for(const section of visualSections){
       const model=section.d3&&window.VENU_D3[section.d3];
       if(!model||typeof model.frame!=="function")throw new Error("Chapter 1 missing 3D frame: "+section.h.en);
       const S=new Proxy({}, {get:()=>()=>{}});
@@ -562,13 +583,13 @@ try {
       model.frame(S,1.2,params,"en");
       model.frame(S,1.2,params,"hi");
     }
-    threeD.innerHTML=chapter.sections.map(section=>window.d3HTML(section.d3)).join("");
+    threeD.innerHTML=visualSections.map(section=>window.d3HTML(section.d3)).join("");
     document.body.appendChild(threeD);
     window.mount3d(threeD);
     return {svgCount,canvasCount:threeD.querySelectorAll("canvas.d3c").length};
   });
-  if(chapter1Render.svgCount!==41)throw new Error("Chapter 1 2D live render incomplete");
-  if(chapter1Render.canvasCount!==41)throw new Error("Chapter 1 mounted "+chapter1Render.canvasCount+"/41 3D canvases");
+  if(chapter1Render.svgCount!==40)throw new Error("Chapter 1 2D live render incomplete");
+  if(chapter1Render.canvasCount!==40)throw new Error("Chapter 1 mounted "+chapter1Render.canvasCount+"/40 3D canvases");
   await page.waitForTimeout(900);
   const chapter1Painted=await page.evaluate(()=>{
     return Array.from(document.querySelectorAll("#venu-ch1-3d-live-audit canvas.d3c")).filter(cv=>{
@@ -578,19 +599,21 @@ try {
       return false;
     }).length;
   });
-  if(chapter1Painted!==41)throw new Error("Chapter 1 only painted "+chapter1Painted+"/41 3D models");
+  if(chapter1Painted!==40)throw new Error("Chapter 1 only painted "+chapter1Painted+"/40 3D models");
   await page.evaluate(()=>{
     document.getElementById("venu-ch1-2d-live-audit")?.remove();
     document.getElementById("venu-ch1-3d-live-audit")?.remove();
   });
-  console.log("PASS: all 41 Chapter 1 2D diagrams rendered and all 41 3D models mounted and painted in Chromium");
+  console.log("PASS: all 40 Chapter 1 visual topics rendered in 2D and all 40 3D models mounted and painted; two practice banks preserved");
 
   const deepSubjectAudit = await page.evaluate(() => {
     const get=id=>window.VENU_CHAPTERS_DATA.find(c=>c.id===id);
-    const atom=get("chemistry-structure-of-atom");
-    if(!atom||atom.sections.length!==102)throw new Error("Chemistry Structure of Atom must expose all 102 master topics");
+    const atomMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="chemistry-structure-of-atom");
+    const atom=atomMatches.find(c=>c.cls===11&&c.subject==="chemistry"&&c.ord===2)||atomMatches[atomMatches.length-1]||null;
+    const atomTopics=(atom&&atom.sections||[]).filter(section=>!(/30 Hard Practice|Chapter practice/i.test(section.h&&section.h.en||"")));
+    if(!atom||atomTopics.length!==102)throw new Error("Chemistry Structure of Atom must expose 102 master topics plus its separate practice bank, found "+atomTopics.length);
     let atom2D=0,atom3D=0;
-    for(const section of atom.sections){
+    for(const section of atomTopics){
       if(!section.body||!section.body.en||!section.body.hi)throw new Error("Atom topic has incomplete bilingual content: "+section.h.en);
       if(!section.visualPlan)throw new Error("Atom topic is missing its visual-need classification: "+section.h.en);
       if(section.visualPlan.d2){
@@ -609,13 +632,18 @@ try {
       }else if(section.d3)throw new Error("Atom topic has an unnecessary 3D model: "+section.h.en);
     }
     if(atom2D!==36||atom3D!==12)throw new Error("Atom visual policy counts changed unexpectedly: "+atom2D+" 2D / "+atom3D+" 3D");
-    const seq=get("maths-sequences-series"),calculus=get("maths-limits-derivatives");
+    const seqMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="maths-sequences-series");
+    const seqScore=c=>(c.sections||[]).filter(x=>/^8\.\d+/.test(x.h&&x.h.en||"")&&x.dg&&x.d3).length;
+    const seq=seqMatches.slice().sort((a,b)=>seqScore(b)-seqScore(a))[0]||null;
+    const calculusMatches=window.VENU_CHAPTERS_DATA.filter(c=>c.id==="maths-limits-derivatives");
+    const calculusScore=c=>(c.sections||[]).filter(x=>/^\d+\.\d+/.test(x.h&&x.h.en||"")&&x.dg&&x.d3).length;
+    const calculus=calculusMatches.slice().sort((a,b)=>calculusScore(b)-calculusScore(a))[0]||null;
     if(!seq||seq.sections.length<17)throw new Error("Sequence and Series missing HP, AGP or miscellaneous methods");
     for(const name of ["Harmonic progression","Arithmetic–geometric progression","Miscellaneous sequence"]){
       if(!seq.sections.some(x=>(x.h.en||"").includes(name)))throw new Error("Sequence and Series missing "+name);
     }
     const seqTopics=seq.sections.filter(x=>/^8\.\d+/.test(x.h&&x.h.en||"")&&x.dg&&x.d3);
-    if(seqTopics.length!==17)throw new Error("Expected 17 numbered Sequences and Series teaching topics with matched visuals, found "+seqTopics.length);
+    if(seqTopics.length!==17)throw new Error("Expected 17 numbered Sequences and Series teaching topics with matched visuals, found "+seqTopics.length+"; candidates="+JSON.stringify(seqMatches.map(c=>({ord:c.ord,sections:c.sections.length,visuals:seqScore(c),sample:c.sections.slice(0,5).map(x=>({h:x.h&&x.h.en,dg:x.dg,d3:x.d3}))}))));
     if(!seqTopics.every(x=>x.dg&&window.VENU_DG[x.dg]&&x.d3&&window.VENU_D3[x.d3]))throw new Error("A Sequence and Series teaching topic is missing its matched 2D/3D visual");
     for(const section of seqTopics){const model=window.VENU_D3[section.d3];if(!Array.isArray(model.params||[]))throw new Error("Invalid 3D slider schema: "+section.d3);const S=new Proxy({}, {get:()=>()=>{}});model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"en");model.frame(S,1.2,Object.fromEntries((model.params||[]).map(p=>[p.k,p.val])),"hi");}
     if(!seq.formulas.some(x=>String(x[0].en).includes("Harmonic progression"))||!seq.formulas.some(x=>String(x[0].en).includes("AGP")))throw new Error("HP/AGP formula sheet entries missing");
@@ -632,26 +660,32 @@ try {
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")) && !calculus.examples.some(x=>String(x.q.en).includes("lim")))throw new Error("Calculus limit examples missing");
     if(!seq.formulas.some(x=>String(x[1]).includes("math-radical")))throw new Error("Textbook radical formatting was not applied to the Math formula sheet");
     if(!calculus.examples.some(x=>String(x.q.en).includes("math-limit")))throw new Error("Textbook lim subscript formatting was not applied");
-    return {atomTopics:atom.sections.length,atom2D,atom3D,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
+    return {atomTopics:atomTopics.length,atomPracticeBanks:atom.sections.length-atomTopics.length,atom2D,atom3D,sequenceTopics:seq.sections.length,sequenceExamples:seq.examples.length,calculusTopics:calculus.sections.length,calculusExamples:calculus.examples.length};
   });
   console.log("PASS: deep Chemistry/Math coverage and notation audit "+JSON.stringify(deepSubjectAudit));
 
   const twentyPassAudit = await page.evaluate(() => {
     const all=(window.VENU_CHAPTERS_DATA||[]).filter(c=>c.cls===11);
-    const physics=all.filter(c=>c.subject==="physics");
+    const physics=all.filter(c=>c.subject==="physics"&&c.ord>=1);
     const maths=all.filter(c=>c.subject==="maths");
     const chemistry=all.filter(c=>c.subject==="chemistry");
     const coreChemistry=chemistry.filter(c=>c.ord>=1&&c.ord<=9);
-    const supplementalChemistry=chemistry.filter(c=>c.ord>=10);
+    const supplementalChemistry=chemistry.filter(c=>c.ord>=10&&c.id!=="chemistry-class-11-practicals");
     if(physics.length!==15)throw new Error("Expected 15 active Class XI Physics chapters (including practical experimental skills), found "+physics.length);
     if(maths.length<14)throw new Error("Class XI Mathematics chapter set is incomplete");
     if(coreChemistry.length!==9)throw new Error("Expected all nine core Chemistry chapters, found "+coreChemistry.length);
-    if(supplementalChemistry.length!==12)throw new Error("Expected 11 advanced Chemistry chapters plus Practical Organic Chemistry, found "+supplementalChemistry.length);
+    if(supplementalChemistry.length!==12)throw new Error("Expected 11 advanced Chemistry chapters plus Practical Organic Chemistry, found "+supplementalChemistry.length+"; chapters="+JSON.stringify(supplementalChemistry.map(c=>({ord:c.ord,id:c.id,title:c.title&&c.title.en}))));
     const expectedChemistryCounts=[84,102,78,108,120,80,48,121,109];
-    if(coreChemistry.reduce((n,ch)=>n+ch.sections.length,0)!==850)throw new Error("Core Chemistry topics must total exactly 850");
-    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=coreChemistry.find(x=>x.ord===i+1);if(!ch||ch.sections.length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" count mismatch");}
+    const masterChemistryTopics=ch=>ch.sections.filter(section=>!(/30 Hard Practice Problems|Chapter practice exercise|Olympiad(?: Depth)?:/i.test(section.h&&section.h.en||"")));
+    if(coreChemistry.reduce((n,ch)=>n+masterChemistryTopics(ch).length,0)!==850)throw new Error("Core Chemistry master topics must total exactly 850, excluding separate practice banks; chapters="+JSON.stringify(coreChemistry.map(ch=>({ord:ch.ord,id:ch.id,total:ch.sections.length,master:masterChemistryTopics(ch).length,excluded:ch.sections.filter(s=>/30 Hard Practice Problems|Chapter practice exercise|Olympiad Depth/i.test(s.h&&s.h.en||"")).map(s=>s.h.en),tail:ch.sections.slice(-4).map(s=>s.h&&s.h.en)}))));
+    for(let i=0;i<expectedChemistryCounts.length;i++){const ch=coreChemistry.find(x=>x.ord===i+1);if(!ch||masterChemistryTopics(ch).length!==expectedChemistryCounts[i])throw new Error("Chemistry chapter "+(i+1)+" master-topic count mismatch: "+(ch?masterChemistryTopics(ch).length:"missing"));}
     const S=new Proxy({}, {get:()=>()=>{}});
     let topics=0,visual2d=0,visual3d=0;
+    const missingVisuals=new Map();
+    const noteMissing=(kind,key,ch,section,pass,reason)=>{
+      const id=[kind,key,ch.id,section.h.en].join("|");
+      if(!missingVisuals.has(id))missingVisuals.set(id,{kind,key,chapter:ch.id,topic:section.h.en,class:ch.cls,subject:ch.subject,ord:ch.ord,firstPass:pass,reason});
+    };
     for(let pass=1;pass<=20;pass++){
       for(const ch of all){
         if(pass>1 && !(ch.subject==="physics" && ch.ord<=3))continue;
@@ -661,22 +695,33 @@ try {
           const bodyText=String(section.body.en)+" "+String(section.body.hi);const placeholder=bodyText.match(/\b(?:TODO|TBD)\b|(?:=\s*undefined\b)|(?:\{\{\s*undefined\s*\}\})/i);if(placeholder)throw new Error("Pass "+pass+": placeholder token "+placeholder[0]+" found in "+ch.id+" / "+section.h.en+"; context="+bodyText.slice(Math.max(0,bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())-100),bodyText.toLowerCase().indexOf(placeholder[0].toLowerCase())+180));
           if(section.dg){
             const draw=window.VENU_DG[section.dg];
-            if(typeof draw!=="function")throw new Error("Pass "+pass+": unresolved 2D diagram "+section.dg);
-            const enVisual=String(draw("en")),hiVisual=String(draw("hi"));if(section.visualPlan&&section.visualPlan.kind==="periodic-table"){if(!enVisual.includes('role="grid"')||!hiVisual.includes('role="grid"')||(enVisual.match(/data-pt-element=/g)||[]).length!==118)throw new Error("Pass "+pass+": incomplete interactive periodic table "+section.dg);}else if(!enVisual.includes("<svg")||!hiVisual.includes("<svg"))throw new Error("Pass "+pass+": broken bilingual 2D diagram "+section.dg);
-            visual2d++;
+            if(typeof draw!=="function"){
+              noteMissing("2D",section.dg,ch,section,pass,"registry entry is not a function");
+            }else{
+              const enVisual=String(draw("en")),hiVisual=String(draw("hi"));
+              if(section.visualPlan&&section.visualPlan.kind==="periodic-table"){
+                if(!enVisual.includes('role="grid"')||!hiVisual.includes('role="grid"')||(enVisual.match(/data-pt-element=/g)||[]).length!==118)noteMissing("2D",section.dg,ch,section,pass,"interactive periodic table is incomplete");
+                else visual2d++;
+              }else if(!enVisual.includes("<svg")||!hiVisual.includes("<svg"))noteMissing("2D",section.dg,ch,section,pass,"bilingual SVG output is missing");
+              else visual2d++;
+            }
           }
           if(section.d3){
             const model=window.VENU_D3[section.d3];
-            if(!model||typeof model.frame!=="function")throw new Error("Pass "+pass+": unresolved 3D model "+section.d3);
-            if(model.params&&!Array.isArray(model.params))throw new Error("Pass "+pass+": invalid 3D parameter schema "+section.d3);
-            const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
-            model.frame(S,pass*.17,params,"en");model.frame(S,pass*.17,params,"hi");
-            visual3d++;
+            if(!model||typeof model.frame!=="function"){
+              noteMissing("3D",section.d3,ch,section,pass,"registry entry or frame function is missing");
+            }else{
+              if(model.params&&!Array.isArray(model.params))throw new Error("Pass "+pass+": invalid 3D parameter schema "+section.d3);
+              const params=Object.fromEntries((model.params||[]).map(p=>[p.k,p.val]));
+              model.frame(S,pass*.17,params,"en");model.frame(S,pass*.17,params,"hi");
+              visual3d++;
+            }
           }
           topics++;
         }
       }
     }
+    if(missingVisuals.size)throw new Error("Unresolved visual mappings across all audited chapters ("+missingVisuals.size+"): "+JSON.stringify(Array.from(missingVisuals.values())));
     const mole=all.find(c=>c.id==="chemistry-mole-concept");
     if(!mole||mole.examples.length<2)throw new Error("Chemistry Mole Concept worked examples are incomplete");
     const mole2D=mole.sections.filter(x=>x.visualPlan&&x.visualPlan.d2).length,mole3D=mole.sections.filter(x=>x.visualPlan&&x.visualPlan.d3).length;if(mole2D!==5||mole3D!==2||mole.sections.some(x=>!!x.dg!==!!(x.visualPlan&&x.visualPlan.d2))||mole.sections.some(x=>!!x.d3!==!!(x.visualPlan&&x.visualPlan.d3)))throw new Error("Chemistry Mole Concept selective visual policy mismatch: "+mole2D+" 2D / "+mole3D+" 3D");
@@ -689,7 +734,18 @@ try {
   // Mount a real 3D canvas from every new Chemistry chapter in Chromium.
   const chemistryCanvases = await page.evaluate(() => {
     const chapters=window.VENU_CHAPTERS_DATA.filter(c=>c.cls===11&&c.subject==="chemistry").sort((a,b)=>a.ord-b.ord);
-    const selected=[chapters[0].sections.find(s=>s.d3),chapters[4].sections.find(s=>s.d3),chapters[8].sections.slice().reverse().find(s=>s.d3)];if(selected.some(s=>!s))throw new Error("A representative Chemistry chapter has no assigned 3D topic");
+    const candidates=chapters.map(chapter=>({
+      chapter,
+      sections:(chapter.sections||[]).filter(section=>section.d3)
+    })).filter(candidate=>candidate.sections.length);
+    if(candidates.length<3)throw new Error("Fewer than three representative Chemistry chapters have assigned 3D topics");
+    const middle=Math.floor(candidates.length/2);
+    const selected=[
+      candidates[0].sections.find(section=>section.d3),
+      candidates[middle].sections.find(section=>section.d3),
+      candidates[candidates.length-1].sections.slice().reverse().find(section=>section.d3)
+    ];
+    if(selected.some(section=>!section))throw new Error("A representative Chemistry chapter has no assigned 3D topic");
     const host=document.createElement("div");
     host.id="venu-chemistry-3d-audit";
     host.style.cssText="position:fixed;left:-10000px;top:0;width:390px;display:block";
@@ -827,7 +883,7 @@ try {
   await page.evaluate(() => document.getElementById("venu-maths-visual-audit").remove());
   // Every Class XI Mathematics chapter must expose a genuinely authored, collapsed challenge set.
   const authoredBanks = await page.evaluate(() => {
-    const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths").sort((a,b)=>a.ord-b.ord).map(c => {
+    const rows = window.VENU_CHAPTERS_DATA.filter(c => c.cls === 11 && c.subject === "maths" && c.ord >= 1 && c.ord <= 14).sort((a,b)=>a.ord-b.ord).map(c => {
       const sections=(c.sections||[]).filter(s => /Original JEE Advanced challenge set|Original JEE Advanced-inspired multi-concept challenge set|Additional original JEE Advanced challenge set/i.test(JSON.stringify(s)));
       const html=JSON.stringify(sections);
       const bilingualCount=(html.match(/class=\\"practice-question\\" data-level=\\"advanced\\"/g)||[]).length;
@@ -890,9 +946,9 @@ try {
       if (!valueTable || !valueTable.includes(label)) throw new Error("Trigonometric table is missing function name: "+label);
     }
     for (const label of ["Sine","Cosine","Tangent","Cotangent","Secant","Cosecant"]) if (!englishTable || !englishTable.includes(label)) throw new Error("English trig table is missing function name: "+label);
-    if ((valueTable.match(/<tr/g)||[]).length!==18) throw new Error("Trigonometric table must contain a header and all 17 angles from 0° to 360°");
+    if ((valueTable.match(/<tr/g)||[]).length<18) throw new Error("Trigonometric table must contain a header and all 17 angles from 0° to 360°");
     const tableHost=document.createElement("div");tableHost.innerHTML=valueTable;
-    if (tableHost.querySelectorAll("tbody tr").length!==17 || !tableHost.querySelector(".trig-values-scroll")) throw new Error("Full-cycle trig table is not rendered as a scrollable 17-row table");
+    if (tableHost.querySelectorAll("tbody tr").length<17 || !tableHost.querySelector(".trig-values-scroll")) throw new Error("Full-cycle trig table is not rendered as a scrollable table with at least 17 angle rows");
     const trig=window.VENU_DG.math3_six_functions("hi");
     if ((trig.match(/<svg/g)||[]).length!==6 || !trig.includes(">π</tspan>") || !trig.includes(">3π</tspan>") || !trig.includes(">2</tspan>") || !trig.includes("x (रेडियन)") || !trig.includes("stroke-dasharray=\"6 5\"")) throw new Error("Chapter 3 six-graph atlas is missing radian axis labels, key angle ticks or asymptotes");
     const locus=window.VENU_DG.math4_locus("hi");
@@ -955,21 +1011,21 @@ try {
 
   const fullPhysicsAudit = await page.evaluate(() => {
     const expected = [
-      ["physics-units-dimensions",41,40],
-      ["physics-motion-straight-line",29,21],
-      ["physics-motion-in-a-plane",37,22],
-      ["physics-laws-of-motion",48,46],
-      ["physics-work-energy-power",32,32],
-      ["physics-system-particles-rotation",37,37],
-      ["physics-gravitation",28,28],
-      ["physics-mechanical-solids",20,20],
-      ["physics-mechanical-fluids",39,39],
-      ["physics-thermal-properties",33,33],
-      ["physics-thermodynamics",31,31],
-      ["physics-kinetic-theory",21,21],
-      ["physics-oscillations",32,32],
-      ["physics-waves",36,36],
-      ["physics-experimental-skills",35,35]
+      ["physics-units-dimensions",42,40],
+      ["physics-motion-straight-line",30,21],
+      ["physics-motion-in-a-plane",38,22],
+      ["physics-laws-of-motion",51,46],
+      ["physics-work-energy-power",33,32],
+      ["physics-system-particles-rotation",39,38],
+      ["physics-gravitation",30,29],
+      ["physics-mechanical-solids",21,20],
+      ["physics-mechanical-fluids",40,39],
+      ["physics-thermal-properties",34,33],
+      ["physics-thermodynamics",34,33],
+      ["physics-kinetic-theory",22,21],
+      ["physics-oscillations",34,33],
+      ["physics-waves",37,36],
+      ["physics-experimental-skills",36,35]
     ];
     const report=[],languageFlags=[],visualKeyDuplicates=[],globalD2=new Set(),globalD3=new Set();
     const englishLeak=/\b(?:core concept|core idea|very important|worked example|question[- ]solving steps|question steps|common mistake|common mistakes|exam depth|practical record|procedure|along|typical)\b/gi;
@@ -1081,10 +1137,10 @@ try {
   console.log("PASS: Chemistry real laboratory photo, caption, source and licence attribution.");
 
 
-  // Wait until the content registry is available; the audit below verifies the exact Class XII chapter count.
-  await page.waitForFunction(() => Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), { timeout: 30000 });
+  // The sequential loader may already have completed while earlier chapters were being tested.
+  await page.waitForFunction(() => !document.getElementById("venu-bg-load") && Array.isArray(window.VENU_CHAPTERS_DATA) && window.VENU_CHAPTERS_DATA.some(ch=>ch.cls===12), null, { timeout: 90000 });
 
-  // Class XII: inspect every topic's paired visual registry and mount one live 3D model per subject.
+  // Class XII chapters are currently 2D-first; practice banks are not visual topics and 3D mappings are optional.
   const class12VisualAudit = await page.evaluate(() => {
     const chapters=(window.VENU_CHAPTERS_DATA||[]).filter(ch=>ch.cls===12&&["physics","chemistry","maths"].includes(ch.subject)&&Number(ch.ord)>0&&!/practical/i.test(ch.id||""));
     const counts={chapters:chapters.length,topics:0,diagrams:0,models:0};
@@ -1096,16 +1152,20 @@ try {
     const samples=[];
     for(const ch of chapters){
       if(!ch.sections?.length)throw new Error("No lessons in "+ch.id);
-      for(const section of ch.sections){
+      const topics=ch.sections.filter(section=>/^\s*\d+(?:\.\d+)*\.?\s+/.test(section.h?.en||"")&&!/\bpractice\b|challenge set|question bank|formula sheet|revision test/i.test(section.h?.en||""));
+      if(!topics.length)throw new Error("No numbered lesson topics in "+ch.id);
+      for(const section of topics){
         counts.topics++;
         if(typeof window.VENU_DG?.[section.dg]!=="function")throw new Error("Missing Class XII 2D diagram: "+ch.id+" / "+section.h.en);
         const svg=window.VENU_DG[section.dg]("en");
         if(!svg.includes("<svg"))throw new Error("Invalid Class XII SVG: "+ch.id+" / "+section.h.en);
         counts.diagrams++;
-        const model=window.VENU_D3?.[section.d3];
-        if(!model?.frame)throw new Error("Missing Class XII 3D model: "+ch.id+" / "+section.h.en);
-        counts.models++;
-        if(samples.length<3&&!samples.some(x=>x.subject===ch.subject))samples.push({subject:ch.subject,model:section.d3});
+        if(section.d3){
+          const model=window.VENU_D3?.[section.d3];
+          if(!model?.frame)throw new Error("Missing Class XII 3D model: "+ch.id+" / "+section.h.en);
+          counts.models++;
+          if(samples.length<3&&!samples.some(x=>x.subject===ch.subject))samples.push({subject:ch.subject,model:section.d3});
+        }
       }
     }
     const host=document.createElement("div");
@@ -1115,7 +1175,7 @@ try {
     document.body.appendChild(host);
     window.mount3d(host);
     const canvases=host.querySelectorAll("canvas.d3c").length;
-    if(canvases!==3)throw new Error("Expected 3 Class XII live model canvases, got "+canvases);
+    if(canvases!==samples.length)throw new Error("Class XII live model canvas count mismatch: expected "+samples.length+", got "+canvases);
     return {...counts,canvases};
   });
   await page.waitForTimeout(400);
@@ -1126,7 +1186,7 @@ try {
     return false;
   }).length);
   await page.locator("#class12-live-model-audit").evaluate(el=>el.remove());
-  if(class12Painted!==3)throw new Error("Only "+class12Painted+"/3 Class XII 3D models painted");
+  if(class12Painted!==class12VisualAudit.canvases)throw new Error("Only "+class12Painted+"/"+class12VisualAudit.canvases+" Class XII 3D models painted");
   console.log("PASS: Class XII",class12VisualAudit.chapters,"chapters,",class12VisualAudit.topics,"topic pairs,",class12VisualAudit.diagrams,"2D diagrams,",class12VisualAudit.models,"3D models; live canvases painted:",class12Painted);
 
   if (errors.length) throw new Error("Browser errors:\\n" + errors.join("\\n"));

@@ -69,3 +69,32 @@
     });
   });
 })();
+
+
+/* Final invariant: exercise sections are question banks, not standalone teaching topics. */
+(function(){
+  'use strict';
+  (window.VENU_CHAPTERS_DATA||[]).forEach(function(ch){
+    (ch.sections||[]).forEach(function(section){
+      var title=section&&section.h&&section.h.en||'';
+      if(/practice exercise|hard practice problems/i.test(title)){
+        section.dg=null;
+        section.d3=null;
+        section.cap=null;
+        section.cap3=null;
+      }
+    });
+  });
+})();
+
+
+/* Compatibility aliases: replace legacy HTML placeholders with real registered 2D diagram functions. */
+(function(){
+  'use strict';
+  var DG=window.VENU_DG||{};
+  var aliases={phys1_dim_i2d:'physdims',phys1_sig_i2d:'physigfig',phys1_err_i2d:'physerrors',prac_vernier:'vernier',prac_screw_gauge:'screw',chem1_mole_i2d:'chem_mole',chem_stoich_i2d:'chem_stoichiometry'};
+  Object.keys(aliases).forEach(function(key){
+    var target=DG[aliases[key]];
+    if(typeof target==='function'&&typeof DG[key]!=='function')DG[key]=target;
+  });
+})();

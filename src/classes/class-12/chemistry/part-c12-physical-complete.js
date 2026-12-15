@@ -5,9 +5,9 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['chem12_raoult_i2d'] = '<div class="i2d" data-i2d="raoult_2d"></div>';
-  DG['chem12_nernst_i2d'] = '<div class="i2d" data-i2d="nernst_2d"></div>';
-  DG['chem12_kinetics_i2d'] = '<div class="i2d" data-i2d="kinetics_2d"></div>';
+  DG['chem12_raoult_i2d'] = window.VENU_I2D_SVG('raoult_2d');
+  DG['chem12_nernst_i2d'] = window.VENU_I2D_SVG('nernst_2d');
+  DG['chem12_kinetics_i2d'] = window.VENU_I2D_SVG('kinetics_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -166,7 +166,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   ['chemistry-solutions', 'chemistry-electrochemistry', 'chemistry-chemical-kinetics'].forEach(function (cid) {

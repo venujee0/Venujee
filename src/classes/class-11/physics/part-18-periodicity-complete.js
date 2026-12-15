@@ -3,7 +3,32 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['chem3_per_i2d'] = '<div class="i2d" data-i2d="periodic_2d"></div>';
+  DG['chem3_per_i2d'] = function(lang) {
+    var symbols = ['H','He','Li','Be','B','C','N','O','F','Ne','Na','Mg','Al','Si','P','S','Cl','Ar','K','Ca','Sc','Ti','V','Cr','Mn','Fe','Co','Ni','Cu','Zn','Ga','Ge','As','Se','Br','Kr','Rb','Sr','Y','Zr','Nb','Mo','Tc','Ru','Rh','Pd','Ag','Cd','In','Sn','Sb','Te','I','Xe','Cs','Ba','La','Ce','Pr','Nd','Pm','Sm','Eu','Gd','Tb','Dy','Ho','Er','Tm','Yb','Lu','Hf','Ta','W','Re','Os','Ir','Pt','Au','Hg','Tl','Pb','Bi','Po','At','Rn','Fr','Ra','Ac','Th','Pa','U','Np','Pu','Am','Cm','Bk','Cf','Es','Fm','Md','No','Lr','Rf','Db','Sg','Bh','Hs','Mt','Ds','Rg','Cn','Nh','Fl','Mc','Lv','Ts','Og'];
+    var cells = [];
+    function put(z, period, group) { cells.push([z, period, group, 0]); }
+    [[1,1,1],[2,1,18],
+     [3,2,1],[4,2,2],[5,2,13],[6,2,14],[7,2,15],[8,2,16],[9,2,17],[10,2,18],
+     [11,3,1],[12,3,2],[13,3,13],[14,3,14],[15,3,15],[16,3,16],[17,3,17],[18,3,18],
+     [19,4,1],[20,4,2],[21,4,3],[22,4,4],[23,4,5],[24,4,6],[25,4,7],[26,4,8],[27,4,9],[28,4,10],[29,4,11],[30,4,12],[31,4,13],[32,4,14],[33,4,15],[34,4,16],[35,4,17],[36,4,18],
+     [37,5,1],[38,5,2],[39,5,3],[40,5,4],[41,5,5],[42,5,6],[43,5,7],[44,5,8],[45,5,9],[46,5,10],[47,5,11],[48,5,12],[49,5,13],[50,5,14],[51,5,15],[52,5,16],[53,5,17],[54,5,18],
+     [55,6,1],[56,6,2],[57,6,3],[72,6,4],[73,6,5],[74,6,6],[75,6,7],[76,6,8],[77,6,9],[78,6,10],[79,6,11],[80,6,12],[81,6,13],[82,6,14],[83,6,15],[84,6,16],[85,6,17],[86,6,18],
+     [87,7,1],[88,7,2],[89,7,3],[104,7,4],[105,7,5],[106,7,6],[107,7,7],[108,7,8],[109,7,9],[110,7,10],[111,7,11],[112,7,12],[113,7,13],[114,7,14],[115,7,15],[116,7,16],[117,7,17],[118,7,18]].forEach(function(p){put(p[0],p[1],p[2]);});
+    for (var z=58; z<=71; z++) cells.push([z,8,z-57,1]);
+    for (var a=90; a<=103; a++) cells.push([a,9,a-89,1]);
+    var title = lang==='hi' ? 'आवर्त सारणी: 118 तत्व और उनके समूह' : 'Periodic table: 118 elements and groups';
+    var svg = '<svg class="diagram2d" viewBox="0 0 900 410" role="grid" aria-label="'+title+'"><rect x="4" y="4" width="892" height="402" rx="10" fill="#ffffff" stroke="#94a3b8"/>';
+    cells.forEach(function(cell) {
+      var z=cell[0], row=cell[1], group=cell[2], f=cell[3];
+      var x=f ? 150+(group-1)*43 : 28+(group-1)*47;
+      var y=f ? (row===8?300:345) : 30+(row-1)*37;
+      var symbol=symbols[z-1];
+      var fill=(group===1||group===2)?'#dbeafe':(group>=13?'#dcfce7':'#fef3c7');
+      svg += '<g data-pt-element="'+z+'" role="gridcell" aria-label="'+z+' '+symbol+'"><rect x="'+x+'" y="'+y+'" width="39" height="30" rx="3" fill="'+fill+'" stroke="#64748b"/><text x="'+(x+4)+'" y="'+(y+9)+'" font-size="6" fill="#334155">'+z+'</text><text x="'+(x+19.5)+'" y="'+(y+22)+'" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">'+symbol+'</text></g>';
+    });
+    svg += '<text x="28" y="287" font-size="9" fill="#475569">'+(lang==='hi'?'लैंथेनाइड':'Lanthanides')+'</text><text x="28" y="332" font-size="9" fill="#475569">'+(lang==='hi'?'ऐक्टिनाइड':'Actinides')+'</text></svg>';
+    return svg;
+  };
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -117,7 +142,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: sec.dg || info.dgOverride || null, d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var c = CH.filter(function (x) { return x.id === 'chemistry-periodicity'; })[0];

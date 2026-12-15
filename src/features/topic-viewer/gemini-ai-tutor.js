@@ -1,4 +1,4 @@
-/* Venu JEE Advanced Free Explainer: Keyless for Students (auto-loads Firestore settings/ai), Pencil Word/Line/Formula Tap, 4-Language Tabs & Free Voice Speak */
+/* Venu JEE offline formula explainer. Cloud AI remains unavailable until a secure API is configured. */
 (function(w,d){
 'use strict';
 var cachedKey=null, keyChecked=false, pencilOn=false, currentAudioText='';
@@ -7,17 +7,7 @@ function lang(){return d.documentElement.lang==='hi'?'hi':'en';}
 function tx(en,hi){return lang()==='hi'?hi:en;}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 
-// Fetch Gemini API key silently from Firestore settings/ai (never asks students!)
-function getGeminiKey(){
-  if(keyChecked)return Promise.resolve(cachedKey);
-  var fb=w.VENU_FIREBASE;
-  if(!fb||!fb.db){keyChecked=true;return Promise.resolve(null);}
-  return fb.db.collection('settings').doc('ai').get().then(function(doc){
-    keyChecked=true;
-    cachedKey=(doc.exists&&doc.data()&&doc.data().geminiKey)?String(doc.data().geminiKey).trim():null;
-    return cachedKey;
-  }).catch(function(){keyChecked=true;return null;});
-}
+function getGeminiKey(){ keyChecked=true; cachedKey=null; return Promise.resolve(null); }
 
 // Built-in JEE PCM Symbol & Formula Decoder (100% offline & free)
 var SYM_DICT={

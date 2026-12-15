@@ -7,10 +7,10 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys3_vec_i2d'] = '<div class="i2d" data-i2d="vec_add"></div>';
-  DG['phys3_proj_i2d'] = '<div class="i2d" data-i2d="proj_2d"></div>';
-  DG['phys3_river_i2d'] = '<div class="i2d" data-i2d="river_boat"></div>';
-  DG['phys3_circ_i2d'] = '<div class="i2d" data-i2d="circ_2d"></div>';
+  DG['phys3_vec_i2d'] = window.VENU_I2D_SVG('vec_add');
+  DG['phys3_proj_i2d'] = window.VENU_I2D_SVG('proj_2d');
+  DG['phys3_river_i2d'] = window.VENU_I2D_SVG('river_boat');
+  DG['phys3_circ_i2d'] = window.VENU_I2D_SVG('circ_2d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -500,11 +500,11 @@
 
     return {
       h: sec.h,
-      dg: info.dgOverride || sec.dg || null,
-      d3: use3D ? (info.d3Key || 'vector') : null,
+      dg: sec.dg || info.dgOverride || null,
+      d3: sec.d3 || (use3D ? (info.d3Key || 'vector') : null),
       cap: sec.cap || { en: tEn, hi: tHi },
-      cap3: use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null,
-      body: { en: buildBody(false), hi: buildBody(true) }
+      cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null,
+      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

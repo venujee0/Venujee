@@ -6,8 +6,8 @@
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
 
-  DG['phys2_kin_i2d'] = '<div class="i2d" data-i2d="kin_graphs"></div>';
-  DG['phys2_rel_i2d'] = '<div class="i2d" data-i2d="rel_motion_1d"></div>';
+  DG['phys2_kin_i2d'] = window.VENU_I2D_SVG('kin_graphs');
+  DG['phys2_rel_i2d'] = window.VENU_I2D_SVG('rel_motion_1d');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -125,7 +125,7 @@
   function upgradeSection(sec) {
     if (!sec || !sec.h) return sec;
     var enH = sec.h.en || '', hiH = sec.h.hi || enH;
-    if (/30 Hard Practice|Chapter practice exercise/i.test(enH)) return sec;
+    if (/practice exercise|hard practice problems|30 hard practice/i.test(enH)) { sec.dg = null; sec.d3 = null; return sec; }
 
     var info = matchBank(enH);
     var tEn = cleanTitle(enH), tHi = cleanTitle(hiH);
@@ -174,11 +174,11 @@
 
     return {
       h: sec.h,
-      dg: info.dgOverride || sec.dg || null,
-      d3: isCar3D ? 'motiontrack' : null,
+      dg: sec.dg || info.dgOverride || null,
+      d3: sec.d3 || (isCar3D ? 'motiontrack' : null),
       cap: sec.cap || { en: tEn, hi: tHi },
       cap3: sec.cap3 || sec.cap || { en: tEn, hi: tHi },
-      body: { en: buildBody(false), hi: buildBody(true) }
+      visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) }
     };
   }
 

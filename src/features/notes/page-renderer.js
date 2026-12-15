@@ -38,7 +38,7 @@ function formatMathHTML(value){
   s=s.replace(/∫\s*_([A-Za-z0-9₀₁₂₃₄₅₆₇₈₉∞−-]+)\^([A-Za-z0-9₀₁₂₃₄₅₆₇₈₉∞−-]+)/g,'∫<sub>$1</sub><sup>$2</sup>');
   s=s.replace(/([A-Za-zΑ-Ωα-ωμσθλωτργηενφχδΔ][⃗→]?)_\{([^{}]+)\}/g,'$1<sub>$2</sub>');
   s=s.replace(/([A-Za-zΑ-Ωα-ωμσθλωτργηενφχδΔ0-9]+)_\(([^()]+)\)/g,'$1<sub>$2</sub>');
-  s=s.replace(/([A-Za-zΑ-Ωα-ωμσθλωτργηενφχδΔ0-9]+)_([A-Za-z0-9⊥∥∞,]+)(?![A-Za-z0-9_])/g,'$1<sub>$2</sub>');
+  s=s.replace(/([A-Za-zΑ-Ωα-ωμσθλωτργηενφχδΔ0-9]+[⃗→]?)_([A-Za-z0-9⊥∥∞,]+)(?![A-Za-z0-9_])/g,'$1<sub>$2</sub>');
   s=s.replace(/([A-Za-z0-9\)\]])\^\{([^{}]+)\}/g,'$1<sup>$2</sup>');
   s=s.replace(/([A-Za-z0-9\)\]])\^\(([^()]+)\)/g,'$1<sup>$2</sup>');
   s=s.replace(/([A-Za-z0-9\)\]])\^([A-Za-z0-9]+|[−-][A-Za-z0-9]+)/g,'$1<sup>$2</sup>');
@@ -140,11 +140,12 @@ function openerBody(bk,p){
 }
 
 function conceptBody(bk,p){
-  var c=bk.info[p.ci].c, s=c.sections[p.si], ownDiagram=!!(s.dg&&DG[s.dg]), keep3D=!!(s.d3&&((window.VENU_D3&&window.VENU_D3[s.d3]&&window.VENU_D3[s.d3].objectPicker)||/vernier|screw|section-24|section-26|grad3d/i.test(s.d3)));
+  var c=bk.info[p.ci].c, s=c.sections[p.si], ownDiagram=!!(s.dg&&DG[s.dg]), model3D=s.d3&&window.VENU_D3&&window.VENU_D3[s.d3], keep3D=!!(model3D&&typeof model3D==='object'&&typeof model3D.frame==='function');
   var bodyHtml=formatMathHTML(t(s.body));
   var fig2Html=ownDiagram?('<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+renderDG(s.dg)+'<figcaption><b>'+t(U.fig)+' '+(p.fig2||p.fig)+'.</b> '+t(s.cap)+'</figcaption></figure>'):(keep3D?'<figure class="fig2"><figcaption><b>'+(lang==='hi'?'2D नामांकित आरेख':'2D labelled schematic')+'</b></figcaption>'+diagram2D(s.d3,lang)+'</figure>':'');
   var fig3Html=keep3D?('<figure class="fig3">'+window.d3HTML(s.d3)+'<figcaption><b>'+t(U.fig)+' '+(ownDiagram?(p.fig||p.fig2):p.fig)+'.</b> '+t(s.cap3||s.cap)+'</figcaption></figure>'):'';
   var extra2Html=(!ownDiagram&&s.dg&&DG[s.dg])?('<figure>'+renderDG(s.dg)+'<figcaption><b>'+t(U.fig)+' '+(p.fig2||p.fig)+'.</b> '+t(s.cap)+'</figcaption></figure>'):'';
+  var photoHtml=s.photo&&s.photo.url?('<figure class="realphoto"><img src="'+esc(s.photo.url)+'" alt="'+esc(t(s.photo.alt))+'"><figcaption>'+esc(t(s.photo.caption))+' <a href="'+esc(s.photo.source)+'" target="_blank" rel="noopener">'+t({en:'Source',hi:'स्रोत'})+'</a></figcaption></figure>'):'';
   if(bodyHtml.indexOf('slot-2d')!==-1){
     bodyHtml=bodyHtml.replace('<div class="slot-2d"></div>', fig2Html||extra2Html);
     fig2Html=''; extra2Html='';
@@ -153,7 +154,7 @@ function conceptBody(bk,p){
     bodyHtml=bodyHtml.replace('<div class="slot-3d"></div>', fig3Html);
     fig3Html='';
   }
-  return '<h2 class="ph">'+t(s.h)+'</h2><div class="sec">'+bodyHtml+fig2Html+fig3Html+extra2Html+'</div>';
+  return '<h2 class="ph">'+t(s.h)+'</h2><div class="sec">'+bodyHtml+photoHtml+fig2Html+fig3Html+extra2Html+'</div>';
 }
 
 function formulasBody(bk,p){

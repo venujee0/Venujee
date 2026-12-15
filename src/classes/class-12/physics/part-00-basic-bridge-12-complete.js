@@ -3,7 +3,7 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['phys12b_diff_i2d'] = '<div class="i2d" data-i2d="diff_slope"></div>';
+  DG['phys12b_diff_i2d'] = window.VENU_I2D_SVG('diff_slope');
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').trim();
@@ -90,7 +90,7 @@
       return out;
     }
 
-    return { h: sec.h, dg: 'phys12b_diff_i2d', d3: null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: null, body: { en: buildBody(false), hi: buildBody(true) } };
+    return { h: sec.h, dg: 'phys12b_diff_i2d', d3: sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var ch0 = CH.filter(function (c) { return c.id === 'physics-basic-bridge-12'; })[0];

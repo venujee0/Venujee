@@ -337,7 +337,9 @@ document.addEventListener('keydown',function(e){
 window.addEventListener('hashchange',function(){if(window.VENU_AUTH_LOCKED){syncSeg();return;}window.VENU_AUTH_SCREEN='';route(true,true);syncSeg()});
 
 syncSeg();
-route(false,false);
+// Authentication renders the locked login/profile screen before this module loads.
+// Do not let the initial book route replace that screen during startup.
+if (!window.VENU_AUTH_LOCKED) route(false,false);
 
 // Expose the existing chapter/test data to the separate Mock Test navigation layer.
 window.VENU_TESTS={11:[],12:[]};

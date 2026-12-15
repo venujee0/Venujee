@@ -3,7 +3,35 @@
   'use strict';
   var CH = window.VENU_CHAPTERS_DATA || [];
   var DG = window.VENU_DG || {};
-  DG['chem4_vsepr_i2d'] = '<div class="i2d" data-i2d="vsepr_2d"></div>';
+  var D3 = window.VENU_D3 = window.VENU_D3 || {};
+  DG['chem4_vsepr_i2d'] = window.VENU_I2D_SVG('vsepr_2d');
+
+  D3['vsepr3d'] = D3['vsepr3d'] || {
+    en: 'VSEPR molecular geometry explorer',
+    hi: 'VSEPR आणविक ज्यामिति मॉडल',
+    h: 0.9, timeline: false, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
+    frame: function (S, t, P, lang) {
+      S.ball([0, 0, 0], 0.22, 'gold');
+      [[0, 1.1, 0], [1, -0.55, 0.65], [-1, -0.55, 0.65], [0, -0.55, -1]].forEach(function (p, i) {
+        S.path([[0, 0, 0], p], 'muted', 2, false, false);
+        S.ball(p, 0.15, ['accent', 'chem', 'bad', 'gold'][i]);
+      });
+      S.hud(0.5, 0.92, lang === 'hi' ? 'AX₄: चतुष्फलकीय, लगभग 109.5°' : 'AX₄: tetrahedral, approximately 109.5°', 'accent', 11, 'center', true);
+    }
+  };
+  D3['mo3d'] = D3['mo3d'] || {
+    en: 'Molecular orbital overlap model',
+    hi: 'आणविक कक्षक अतिव्यापन मॉडल',
+    h: 0.9, timeline: false, view: { yaw: -0.55, pitch: 0.35, zoom: 1.05 }, params: [],
+    frame: function (S, t, P, lang) {
+      S.ball([-0.82, 0, 0], 0.22, 'accent');
+      S.ball([0.82, 0, 0], 0.22, 'chem');
+      S.path([[-0.58, 0, 0], [0.58, 0, 0]], 'muted', 3, false, false);
+      S.ring([-0.82, 0, 0], 0.55, 'xz', 'accent', 2);
+      S.ring([0.82, 0, 0], 0.55, 'xz', 'chem', 2);
+      S.hud(0.5, 0.92, lang === 'hi' ? 'बंधनकारी और प्रतिबंधनकारी आणविक कक्षक' : 'Bonding and antibonding molecular orbitals', 'accent', 11, 'center', true);
+    }
+  };
 
   function cleanTitle(str) {
     return String(str || '').replace(/^\d+(?:\.\d+)*\.?\s*/, '').replace(/\s*—\s*अवधारणा$/, '').trim();
@@ -122,7 +150,12 @@
       return out;
     }
 
-    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: use3D ? info.d3Key : null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: use3D ? (sec.cap || { en: tEn, hi: tHi }) : null, body: { en: buildBody(false), hi: buildBody(true) } };
+    var resolvedD3 = null;
+    if (use3D) {
+      if (D3[info.d3Key]) resolvedD3 = info.d3Key;
+      else if (sec.d3 && D3[sec.d3]) resolvedD3 = sec.d3;
+    }
+    return { h: sec.h, dg: info.dgOverride || sec.dg || null, d3: resolvedD3 || sec.d3 || null, cap: sec.cap || { en: tEn, hi: tHi }, cap3: (use3D ? (sec.cap3 || sec.cap || { en: tEn, hi: tHi }) : null) || sec.cap3 || null, visualPlan: sec.visualPlan || null, photo: sec.photo || null, body: { en: buildBody(false), hi: buildBody(true) } };
   }
 
   var c = CH.filter(function (x) { return x.id === 'chemistry-chemical-bonding'; })[0];
