@@ -60,6 +60,17 @@
     deleteAdminItem: function (type, id) { return request('/api/v1/admin/' + encodeURIComponent(type) + '/' + encodeURIComponent(id), { method: 'DELETE' }); },
     sendAdminNotification: function (title, body, userId) { return request('/api/v1/admin/notifications', { method: 'POST', body: { title: title, body: body, userId: userId || null } }); },
     setAdminBanner: function (text, active) { return request('/api/v1/admin/banner', { method: 'POST', body: { text: text, active: !!active } }); },
+    getPublicCms: function () { return request('/api/v1/cms/public'); },
+    getAdminAnalytics: function () { return request('/api/v1/admin/analytics'); },
+    getAdminCmsAll: function () { return request('/api/v1/admin/cms/all'); },
+    saveAdminPaper: function (payload) { return request('/api/v1/admin/cms/papers', { method: 'POST', body: payload }); },
+    toggleAdminPaper: function (id, status) { return request('/api/v1/admin/cms/papers/' + encodeURIComponent(id), { method: 'PATCH', body: { status: status } }); },
+    deleteAdminPaper: function (id) { return request('/api/v1/admin/cms/papers/' + encodeURIComponent(id), { method: 'DELETE' }); },
+    deleteAdminQuestion: function (id) { return request('/api/v1/admin/cms/questions/' + encodeURIComponent(id), { method: 'DELETE' }); },
+    saveAdminChapter: function (payload) { return request('/api/v1/admin/cms/chapters', { method: 'POST', body: payload }); },
+    deleteAdminChapter: function (id) { return request('/api/v1/admin/cms/chapters/' + encodeURIComponent(id), { method: 'DELETE' }); },
+    saveAdminSettings: function (payload) { return request('/api/v1/admin/settings', { method: 'POST', body: payload }); },
+    adjustAdminUserXp: function (id, amount, reason) { return request('/api/v1/admin/users/' + encodeURIComponent(id) + '/xp', { method: 'POST', body: { amount: amount, reason: reason || 'Admin adjustment' } }); },
     health: function () { return request('/api/v1/health'); }
   };
   w.VENU_CLOUDFLARE_API = api;
