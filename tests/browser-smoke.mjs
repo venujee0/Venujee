@@ -240,15 +240,19 @@ try {
   await page.locator('[data-lang="en"]').click();
   await page.waitForFunction(() => document.documentElement.lang === "en");
 
-  // Navigate Class 12 book & verify it opens cleanly
+  // Navigate Class 12 book cover -> Page 1 & verify it opens cleanly
   await page.goto(baseURL + "#c12", { waitUntil: "domcontentloaded" });
   await page.locator('#app a.btn.pri[href^="#b12-"]').first().waitFor({ state: "visible", timeout: 15000 });
   await page.locator('#app a.btn.pri[href^="#b12-"]').first().click();
+  await page.locator("#app .cvwrap").waitFor({ state: "visible", timeout: 15000 });
+  await page.locator('#app .cvwrap a.btn.pri').first().click();
   await page.locator("#app .paper").waitFor({ state: "visible", timeout: 15000 });
 
-  // Verify 118-element Interactive Periodic Table
+  // Verify Class 11 Chemistry TOC & 118-element Interactive Periodic Table
   await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
+  await page.locator("#app a.tl").filter({ hasText: /Periodicity|Periodic/i }).first().waitFor({ state: "visible", timeout: 15000 });
   await page.locator("#app a.tl").filter({ hasText: /Periodicity|Periodic/i }).first().click();
+  await page.locator("#app .paper").waitFor({ state: "visible", timeout: 15000 });
   const ptCount = await page.locator("#app [data-pt-element]").count();
   if (ptCount > 0 && ptCount !== 118) {
     throw new Error("Periodic table must show all 118 elements, got " + ptCount);
