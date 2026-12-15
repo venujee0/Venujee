@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://venujee.pages.dev/sitemap.xml
