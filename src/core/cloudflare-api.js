@@ -37,15 +37,29 @@
     getProfile: function () { return request('/api/v1/profile'); },
     updateProfile: function (input) { return request('/api/v1/profile', { method: 'PATCH', body: input }); },
     recordActivity: function (eventType, details) { return request('/api/v1/activity', { method: 'POST', body: { eventType: eventType, details: details || {} } }); },
+    getMyActivity: function () { return request('/api/v1/my/activity'); },
+    getMyXp: function () { return request('/api/v1/my/xp'); },
+    getMyDoubts: function () { return request('/api/v1/my/doubts'); },
+    addDoubt: function (input) { return request('/api/v1/my/doubts', { method: 'POST', body: input }); },
+    deleteDoubt: function (id) { return request('/api/v1/my/doubts/' + encodeURIComponent(id), { method: 'DELETE' }); },
+    getNotifications: function () { return request('/api/v1/notifications'); },
     sendFeedback: function (category, message) { return request('/api/v1/feedback', { method: 'POST', body: { category: category, message: message } }); },
     sendHelpRequest: function (subject, message) { return request('/api/v1/help-requests', { method: 'POST', body: { subject: subject, message: message } }); },
     sendReport: function (reportType, details, targetType, targetId) { return request('/api/v1/reports', { method: 'POST', body: { reportType: reportType, details: details, targetType: targetType || null, targetId: targetId || null } }); },
-    getMyAttempts: function (limit) { return request('/api/v1/my/attempts?limit=' + encodeURIComponent(limit || 30)); },
+    getMyAttempts: function (limit) { return request('/api/v1/my/attempts?limit=' + encodeURIComponent(limit || 50)); },
     getAdminOverview: function () { return request('/api/v1/admin/overview'); },
-    getAdminUsers: function (limit, offset) { return request('/api/v1/admin/users?limit=' + encodeURIComponent(limit || 50) + '&offset=' + encodeURIComponent(offset || 0)); },
+    getAdminUsers: function (limit, offset, query) {
+      var u = '/api/v1/admin/users?limit=' + encodeURIComponent(limit || 100) + '&offset=' + encodeURIComponent(offset || 0);
+      if (query) u += '&q=' + encodeURIComponent(query);
+      return request(u);
+    },
+    updateAdminUser: function (id, patch) { return request('/api/v1/admin/users/' + encodeURIComponent(id), { method: 'PATCH', body: patch }); },
     getAdminQueues: function () { return request('/api/v1/admin/queues'); },
+    getAdminActivity: function () { return request('/api/v1/admin/activity'); },
     updateAdminQueue: function (type, id, status) { return request('/api/v1/admin/' + encodeURIComponent(type) + '/' + encodeURIComponent(id), { method: 'PATCH', body: { status: status } }); },
+    deleteAdminItem: function (type, id) { return request('/api/v1/admin/' + encodeURIComponent(type) + '/' + encodeURIComponent(id), { method: 'DELETE' }); },
     sendAdminNotification: function (title, body, userId) { return request('/api/v1/admin/notifications', { method: 'POST', body: { title: title, body: body, userId: userId || null } }); },
+    setAdminBanner: function (text, active) { return request('/api/v1/admin/banner', { method: 'POST', body: { text: text, active: !!active } }); },
     health: function () { return request('/api/v1/health'); }
   };
   w.VENU_CLOUDFLARE_API = api;

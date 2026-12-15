@@ -744,3 +744,108 @@ html, body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grays
   .eq,.fx{font-size:0.92rem;padding:8px 10px}
   .mtx-wrap{max-width:100%;overflow-x:auto;display:inline-block;vertical-align:middle}
 }
+
+
+/* ===== VenuJEE Profile, Bell Notifications, Admin Command Center & Maths Needle ===== */
+.vj-scale-needle{transform-origin:40px 44px;animation:vjScaleNeedle 4.2s ease-in-out infinite}
+@keyframes vjScaleNeedle{
+  0%{transform:translate(0,0) rotate(0deg)}
+  20%{transform:translate(0,-5px) rotate(-18deg)}
+  40%{transform:translate(5px,0) rotate(22deg)}
+  60%{transform:translate(0,5px) rotate(-12deg)}
+  80%{transform:translate(-5px,0) rotate(16deg)}
+  100%{transform:translate(0,0) rotate(0deg)}
+}
+
+.venu-avatar-img{width:24px;height:24px;border-radius:50%;object-fit:cover;border:1.5px solid rgba(255,255,255,.7);flex-shrink:0}
+.vj-bell-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-width:38px;font-size:15px}
+.vj-bell-badge{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:#ef4444;color:#fff;font-size:10.5px;font-weight:800;line-height:18px;text-align:center;box-shadow:0 2px 6px rgba(239,68,68,.45)}
+.vj-top-banner{background:linear-gradient(90deg,#1d4ed8,#2563eb,#0284c7);color:#fff;font-size:13px;font-weight:600;padding:8px 14px;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
+.vj-top-banner button{background:rgba(255,255,255,.2);border:none;color:#fff;border-radius:999px;padding:2px 9px;font-size:12px;cursor:pointer;font-weight:700}
+
+.vj-doubt-btn{margin-left:auto;padding:4px 10px;border-radius:999px;border:1px solid #cbd5e1;background:#fff;color:#1e293b;font-size:12px;font-weight:700;cursor:pointer;transition:.15s}
+.vj-doubt-btn:hover{border-color:#2563eb;color:#2563eb}
+.vj-doubt-btn.is-marked{background:#fef3c7;border-color:#f59e0b;color:#92400e}
+body.dark .vj-doubt-btn{background:#1e293b;color:#e2e8f0;border-color:#475569}
+body.dark .vj-doubt-btn.is-marked{background:#451a03;border-color:#f59e0b;color:#fde68a}
+
+/* Option 2 Crisp White & Royal Blue Profile Shell */
+.vj-prof-shell{max-width:780px;margin:14px auto 32px;background:#ffffff;color:#0f172a;border:1px solid #e2e8f0;border-radius:20px;box-shadow:0 16px 40px rgba(15,23,42,.08);overflow:hidden}
+body.dark .vj-prof-shell{background:#0f172a;color:#f1f5f9;border-color:#1e293b}
+.vj-prof-hero{background:linear-gradient(135deg,#1e3a8a 0%,#2563eb 60%,#0ea5e9 100%);color:#fff;padding:20px}
+.vj-prof-hero-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.vj-prof-avatar-lg{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.18);border:2.5px solid rgba(255,255,255,.8);display:flex;align-items:center;justify-content:center;font-size:32px;overflow:hidden;flex-shrink:0}
+.vj-prof-avatar-lg img{width:100%;height:100%;object-fit:cover}
+.vj-prof-meta{flex:1;min-width:180px}
+.vj-prof-meta h1{margin:0;font-size:20px;font-weight:800;color:#fff}
+.vj-prof-sub{font-size:12.5px;opacity:.9;margin-top:2px}
+.vj-tier-pill{display:inline-flex;align-items:center;gap:5px;margin-top:6px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.2);font-size:12px;font-weight:700;backdrop-filter:blur(4px)}
+.vj-prof-hero-actions{display:flex;gap:8px;flex-wrap:wrap}
+.vj-prof-hero-actions .btn{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);font-size:12.5px;padding:7px 12px}
+.vj-xp-box{margin-top:14px;background:rgba(15,23,42,.22);border-radius:12px;padding:10px 12px}
+.vj-xp-row{display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-bottom:6px}
+.vj-xp-track{height:8px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden}
+.vj-xp-fill{height:100%;background:linear-gradient(90deg,#fde047,#4ade80);border-radius:999px;transition:width .4s ease}
+
+.vj-tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:#f8fafc;border-bottom:1px solid #e2e8f0;-webkit-overflow-scrolling:touch}
+body.dark .vj-tabs{background:#1e293b;border-color:#334155}
+.vj-tab{flex:0 0 auto;border:1px solid #cbd5e1;background:#fff;color:#334155;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.vj-tab.is-active{background:#2563eb;color:#fff;border-color:#2563eb;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+body.dark .vj-tab{background:#0f172a;color:#cbd5e1;border-color:#334155}
+body.dark .vj-tab.is-active{background:#2563eb;color:#fff;border-color:#2563eb}
+.vj-tab-panel{padding:18px}
+
+.vj-tier-ladder{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0 18px}
+.vj-tier-card{border:1px solid #e2e8f0;border-radius:12px;padding:10px;text-align:center;background:#f8fafc}
+.vj-tier-card.is-unlocked{border-color:#2563eb;background:#eff6ff}
+body.dark .vj-tier-card{background:#1e293b;border-color:#334155}
+body.dark .vj-tier-card.is-unlocked{background:#172554;border-color:#3b82f6}
+
+.vj-avatar-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:8px 0 12px}
+@media(max-width:480px){.vj-avatar-grid{grid-template-columns:repeat(4,1fr)}}
+.vj-avatar-opt{height:46px;border-radius:12px;border:1.5px solid #cbd5e1;background:#f8fafc;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.vj-avatar-opt.is-selected{border-color:#2563eb;background:#dbeafe;box-shadow:0 0 0 2px rgba(37,99,235,.25)}
+body.dark .vj-avatar-opt{background:#1e293b;border-color:#334155}
+body.dark .vj-avatar-opt.is-selected{background:#1e3a8a;border-color:#60a5fa}
+
+.vj-kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:16px}
+.vj-kpi-card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:12px}
+.vj-kpi-card span{display:block;font-size:11.5px;color:#64748b;font-weight:600}
+.vj-kpi-card strong{display:block;font-size:20px;font-weight:800;color:#1d4ed8;margin-top:3px}
+body.dark .vj-kpi-card{background:#1e293b;border-color:#334155}
+body.dark .vj-kpi-card span{color:#94a3b8}
+body.dark .vj-kpi-card strong{color:#60a5fa}
+
+.vj-chart-card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px;margin-bottom:14px}
+body.dark .vj-chart-card{background:#1e293b;border-color:#334155}
+.vj-chart-card h3{margin:0 0 10px;font-size:14.5px}
+.vj-bar-chart{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:130px;padding-top:16px}
+.vj-bar-col{display:flex;flex-direction:column;align-items:center;gap:5px;height:100%;justify-content:flex-end}
+.vj-bar-fill{width:100%;max-width:34px;min-height:4px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#3b82f6,#1d4ed8);transition:height .3s ease}
+.vj-bar-val{font-size:11px;font-weight:700;color:#475569}
+.vj-bar-lbl{font-size:11px;font-weight:700;color:#64748b}
+body.dark .vj-bar-val,body.dark .vj-bar-lbl{color:#cbd5e1}
+
+.vj-doubt-item,.vj-lb-row,.vj-admin-user-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 12px;border:1px solid #e2e8f0;border-radius:12px;margin-bottom:8px;background:#fff}
+body.dark .vj-doubt-item,body.dark .vj-lb-row,body.dark .vj-admin-user-row{background:#0f172a;border-color:#334155}
+
+/* Admin Command Center */
+.vj-admin-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 16px}
+.vj-admin-search{width:100%;max-width:340px;padding:8px 12px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:10px;font-size:13.5px}
+.vj-badge-status{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:800;text-transform:uppercase}
+.vj-badge-status.is-open{background:#fef3c7;color:#92400e}
+.vj-badge-status.is-resolved{background:#dcfce7;color:#166534}
+.vj-badge-status.is-blocked{background:#fee2e2;color:#991b1b}
+.vj-badge-status.is-admin{background:#dbeafe;color:#1e40af}
+.vj-action-row{display:flex;gap:6px;flex-wrap:wrap}
+.btn-xs{padding:4px 9px;font-size:12px;border-radius:8px;border:1px solid #cbd5e1;background:#f8fafc;color:#0f172a;cursor:pointer;font-weight:700}
+.btn-xs.is-danger{background:#fee2e2;border-color:#fca5a5;color:#991b1b}
+.btn-xs.is-ok{background:#dcfce7;border-color:#86efac;color:#166534}
+body.dark .btn-xs{background:#1e293b;color:#e2e8f0;border-color:#475569}
+
+/* Bell Notification Modal */
+.vj-notif-backdrop{position:fixed;inset:0;z-index:9998;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:16px}
+.vj-notif-modal{width:100%;max-width:460px;max-height:80dvh;overflow:auto;background:#fff;color:#0f172a;border-radius:18px;padding:18px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+body.dark .vj-notif-modal{background:#0f172a;color:#f1f5f9;border:1px solid #334155}
+.vj-notif-item{padding:10px 12px;border-radius:12px;background:#f8fafc;border:1px solid #e2e8f0;margin-bottom:8px}
+body.dark .vj-notif-item{background:#1e293b;border-color:#334155}
