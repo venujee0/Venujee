@@ -780,8 +780,11 @@
   }
 
   function detectKind(container) {
-    const key = String(container.getAttribute('data-d3') || '').toLowerCase();
-    const txt = String(container.textContent || '').toLowerCase();
+    const rawKey = String(container.getAttribute('data-d3') || '');
+    const reg = window.VENU_D3 && window.VENU_D3[rawKey];
+    const key = String((reg && reg.baseKind) || rawKey).toLowerCase();
+    const title = reg ? String((reg.en || '') + ' ' + (reg.hi || '')).toLowerCase() : '';
+    const txt = String(container.textContent || '').toLowerCase() + ' ' + title;
     if (/vernier|section-24/.test(key) || /vernier|वर्नियर/.test(txt)) return 'vernier';
     if (/screw|micrometer|section-26/.test(key) || /screw gauge|micrometer|स्क्रू गेज/.test(txt)) return 'micrometer';
     if (/grad3d|gradient/.test(key)) return 'grad3d';
@@ -799,7 +802,7 @@
       if (!host.isConnected) return;
       const hi = !!(window.VENU_RUNTIME && window.VENU_RUNTIME.lang === 'hi');
       cv.style.setProperty('display', 'none', 'important');
-      container.querySelectorAll('.d3instrument,.d3b,.d3p,.d3time,.d3z,.d3object,.d3drive,.d3sound').forEach(el => {
+      container.querySelectorAll('.d3instrument,.d3b,.d3p,.d3time,.d3z,.d3object,.d3drive,.d3sound,.d3bar,.d3camera,.d3zoom,.d3pars').forEach(el => {
         el.style.setProperty('display', 'none', 'important');
       });
       host.querySelectorAll('.d3-cad-wrap').forEach(n => n.remove());
