@@ -244,7 +244,7 @@ try {
   await page.goto(baseURL + "#c12", { waitUntil: "domcontentloaded" });
   await page.locator('#app a.btn.pri[href^="#b12-"]').first().waitFor({ state: "visible", timeout: 15000 });
   await page.locator('#app a.btn.pri[href^="#b12-"]').first().click();
-  await page.locator("#app a.tl").first().waitFor({ state: "visible", timeout: 15000 });
+  await page.locator("#app .paper").waitFor({ state: "visible", timeout: 15000 });
 
   // Verify 118-element Interactive Periodic Table
   await page.goto(baseURL + "#b11-chemistry-toc", { waitUntil: "domcontentloaded" });
